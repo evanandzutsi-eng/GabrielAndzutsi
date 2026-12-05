@@ -1,4 +1,4 @@
-# Gabriel Akwashiki Andzutsi — Academic Portfolio
+# Dr. Gabriel Akwashiki Andzutsi — Academic Portfolio
 
 A single-page academic portfolio for **Dr. Gabriel Akwashiki Andzutsi**, an Economics educator, researcher and author. The site presents documented publications, research interests, teaching areas, academic profile, a book feature and a student learning hub in a premium navy, cream and gold design.
 

@@ -259,9 +259,24 @@ npm run audit:browser
 
 If Chrome is not in the default Windows location, set `CHROME_PATH`. If the preview runs elsewhere, set `PREVIEW_URL`.
 
-## 13. Conclusion
+## 13. Live deployment
 
-The build is internally consistent, prerenders correctly, includes the owner-supplied portrait with descriptive alt text and a preload hint, passes content guardrails, has no console errors or horizontal overflow at the tested viewports, and exposes a usable, labelled interface on desktop and mobile.
+The production site was deployed to Vercel on 5 December 2026 and audited against the live URL with `PREVIEW_URL=https://gabrielandzutsi.vercel.app`.
+
+| Check | Result |
+| --- | --- |
+| Production URL | https://gabrielandzutsi.vercel.app |
+| HTTP response | 200, `text/html; charset=utf-8` |
+| Canonical / OG / sitemap origin | `https://gabrielandzutsi.vercel.app` |
+| Portrait | `/portrait.jpg` returns 200, `image/jpeg`, 123,814 bytes |
+| Browser audit | 0 console errors, 0 horizontal overflow at 1440×900 and 390×844 |
+| Portrait in browser | Loaded at 944 × 1125, descriptive alt text present |
+| Deployment protection | Public production alias; no authentication wall |
+| Git integration | `main` connected to the Vercel project; push-triggered production build reached **Ready** |
+
+## 14. Conclusion
+
+The build is internally consistent, prerenders correctly, includes the owner-supplied portrait with descriptive alt text and a preload hint, passes content guardrails, has no console errors or horizontal overflow at the tested viewports, and exposes a usable, labelled interface on desktop and mobile. The live Vercel deployment reproduces the tested build with the production canonical URL.
 
 **Testing status: Pass with documented limitations.**  
-**Launch status: Blocked pending owner confirmations and deployment approval.**
+**Launch status: Live; remaining items are content confirmations, not technical blockers.**

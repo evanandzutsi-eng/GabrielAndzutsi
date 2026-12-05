@@ -122,9 +122,10 @@ No course files, lecture notes, grades, deadlines or downloadable materials are 
 
 ### Domain, hosting and launch
 
-- [ ] Final domain name and HTTPS origin.
-- [ ] Hosting provider and account owner.
-- [ ] Approval to deploy.
+- [x] Final domain name and HTTPS origin — `https://gabrielandzutsi.vercel.app` (free Vercel subdomain, deployed 5 December 2026).
+- [x] Hosting provider and account owner — Vercel Hobby project `gabrielandzutsi`, owner `evanandzutsi-engs-projects`.
+- [x] Approval to deploy — owner instructed deployment on 5 December 2026.
+- [ ] Custom domain purchase (optional; the free `*.vercel.app` subdomain is in use).
 - [ ] Whether analytics, Search Console or other third-party services may be connected.
 - [ ] Privacy/cookie requirements.
 - [ ] Final review of the site as a personal academic portfolio, not an official institutional website.
@@ -139,7 +140,7 @@ Resolve or explicitly accept the following before publishing:
 4. Final verification of all publication metadata and links.
 5. Book details or a decision to keep the pending label.
 6. Confirmation of portrait publication rights, credit and crop.
-7. Domain/hosting approval and the final `VITE_SITE_URL`.
+7. Custom domain decision. Deployment is live at `https://gabrielandzutsi.vercel.app` with `VITE_SITE_URL` set accordingly.
 8. Contact-form delivery decision and any privacy notice.
 9. Owner sign-off on research interests and teaching wording.
 
@@ -155,6 +156,6 @@ Resolve or explicitly accept the following before publishing:
 > 6. Whether the supplied portrait may be published, whether a photographer credit is required, and whether the current crop is acceptable.
 > 7. Whether the teaching areas and research interests are accurate.
 > 8. Whether the student hub should remain “in preparation”.
-> 9. Your preferred domain and whether I may deploy.
+> 9. Whether you want to keep the free `gabrielandzutsi.vercel.app` address or connect a custom domain.
 
 Do not convert any answer into public copy until it is confirmed in writing.

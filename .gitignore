@@ -9,3 +9,6 @@ dist-server/
 .vercel/
 .chrome-audit/
 andzutsi-academic-website.zip
+
+.vercel
+.env*

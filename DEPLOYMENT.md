@@ -48,15 +48,34 @@ There are no server-side routes. The site is one prerendered HTML page with in-p
 
 ## 3. Vercel
 
-1. Import the repository into Vercel (requires owner approval).
-2. Framework preset: **Vite**.
-3. Build command: `npm run build`.
-4. Output directory: `dist`.
-5. Add environment variable `VITE_SITE_URL` for Production (and Preview if desired). Add `VITE_CONTACT_EMAIL` and `VITE_CONTACT_ENDPOINT` only if used.
-6. Use Node.js 20.19+ (22 LTS recommended).
-7. Deploy, then verify the live canonical URL, social image, sitemap and contact form.
+**Current deployment**
 
-`vercel.json` is not required. If the repository is connected through Git, Vercel will rebuild on pushes.
+| Item | Value |
+| --- | --- |
+| Production URL | https://gabrielandzutsi.vercel.app |
+| Vercel project | `gabrielandzutsi` (team `evanandzutsi-engs-projects`) |
+| GitHub repository | https://github.com/evanandzutsi-eng/GabrielAndzutsi |
+| Production branch | `main` (Git integration connected; pushes deploy automatically) |
+| Framework preset | Vite |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Node.js | 26.x on Vercel (Vite requires ≥ 20.19) |
+
+`vercel.json` pins the framework, build command, install command and output directory so Vercel does not fall back to serving `public/`. Environment variables `VITE_SITE_URL` and `VITE_CONTACT_EMAIL` are set for both Production and Preview.
+
+**Manual deploy**
+
+1. `vercel link --project gabrielandzutsi`
+2. `vercel --prod`
+3. Verify `https://gabrielandzutsi.vercel.app/`, `/portrait.jpg`, `/og-image.png`, `/sitemap.xml` and `/robots.txt`.
+
+**New project from scratch**
+
+1. Import the repository into Vercel.
+2. Framework preset: **Vite**; build command `npm run build`; output directory `dist`.
+3. Add `VITE_SITE_URL` for Production and Preview. Add `VITE_CONTACT_EMAIL` and `VITE_CONTACT_ENDPOINT` only if used.
+4. Use Node.js 20.19+ (22 LTS or newer recommended).
+5. Deploy, then verify the live canonical URL, social image, sitemap and contact form.
 
 ## 4. Netlify
 

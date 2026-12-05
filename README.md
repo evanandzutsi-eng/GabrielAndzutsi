@@ -2,7 +2,10 @@
 
 A single-page academic portfolio for **Dr. Gabriel Akwashiki Andzutsi**, an Economics educator, researcher and author. The site presents documented publications, research interests, teaching areas, academic profile, a book feature and a student learning hub in a premium navy, cream and gold design.
 
-> **Status:** Deployment-ready source, not yet deployed. The site deliberately marks unverified details instead of presenting them as facts. See [CONFIRMATIONS.md](CONFIRMATIONS.md) before public launch.
+> **Live:** https://gabrielandzutsi.vercel.app
+> **Repository:** https://github.com/evanandzutsi-eng/GabrielAndzutsi
+>
+> The site deliberately marks unverified details instead of presenting them as facts. See [CONFIRMATIONS.md](CONFIRMATIONS.md) before public launch.
 
 ## Technology
 
@@ -167,9 +170,11 @@ The page is still a single URL with in-page anchors; the prerender improves craw
 
 ## Deployment
 
-See [DEPLOYMENT.md](DEPLOYMENT.md) for Vercel, Netlify and generic static-hosting instructions, including build command, output directory and environment variables.
+The site is deployed on Vercel at **https://gabrielandzutsi.vercel.app**, using the free `*.vercel.app` subdomain. The GitHub repository at **https://github.com/evanandzutsi-eng/GabrielAndzutsi** is connected to the Vercel project, so pushes to `main` deploy to production automatically. Build settings are pinned in `vercel.json` (Vite, `npm run build`, output `dist`).
 
-**No deployment, domain purchase or third-party account connection has been performed.**
+See [DEPLOYMENT.md](DEPLOYMENT.md) for redeployment, Netlify and generic static-hosting instructions.
+
+No custom domain has been purchased. The public contact email and LinkedIn profile remain subject to owner confirmation.
 
 ## Factual integrity
 

@@ -1,0 +1,244 @@
+/* ── Top bar ───────────────────────────────────────────── */
+.topbar {
+  background: var(--navy-950);
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 36px;
+  padding-block: 7px;
+}
+
+.topbar__label {
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: 0.62rem;
+  font-weight: 600;
+}
+
+.topbar__label span {
+  color: var(--gold-400);
+  margin-inline: 4px;
+}
+
+.topbar__meta {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.topbar__meta span,
+.topbar__meta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.topbar__meta a {
+  color: var(--gold-200);
+  transition: color 0.2s ease;
+}
+
+.topbar__meta a:hover {
+  color: var(--white);
+}
+
+/* ── Header / navigation ───────────────────────────────── */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--cream-50);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 82px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand__mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--navy-900);
+  color: var(--gold-200);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.18rem;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand__text strong {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 0.98rem;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--navy-900);
+}
+
+.brand__text small {
+  font-size: 0.56rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.nav__links ul {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav__links a {
+  position: relative;
+  display: inline-block;
+  padding-block: 6px;
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: var(--ink-600);
+  transition: color 0.2s ease;
+}
+
+.nav__links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--gold-500);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s ease;
+}
+
+.nav__links a:hover,
+.nav__links a[aria-current="location"] {
+  color: var(--navy-900);
+}
+
+.nav__links a:hover::after,
+.nav__links a[aria-current="location"]::after {
+  transform: scaleX(1);
+}
+
+.nav__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--navy-900);
+  cursor: pointer;
+}
+
+.nav__mobile-only {
+  display: none;
+}
+
+/* ── Footer ────────────────────────────────────────────── */
+.footer {
+  background: var(--navy-950);
+  color: rgba(255, 255, 255, 0.7);
+  padding-block: 54px 30px;
+}
+
+.footer__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 36px;
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer__brand .brand__mark {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.footer__brand strong {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.02rem;
+  color: var(--white);
+}
+
+.footer__brand p {
+  font-size: 0.68rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.48);
+  margin-top: 4px;
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  font-size: 0.76rem;
+}
+
+.footer__nav a {
+  color: rgba(255, 255, 255, 0.66);
+  transition: color 0.2s ease;
+}
+
+.footer__nav a:hover {
+  color: var(--gold-200);
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 38px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.68rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer__disclaimer {
+  margin-top: 14px;
+  max-width: 780px;
+  font-size: 0.64rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.38);
+}

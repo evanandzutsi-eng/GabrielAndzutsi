@@ -1,0 +1,36 @@
+
+> gabriel-andzutsi-academic-website@1.0.0 build
+> tsc --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir dist-server && node scripts/prerender.mjs
+
+[36mvite v8.4.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+Γ£ô 2237 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                               4.35 kB Γöé gzip:  1.37 kB
+dist/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2      10.25 kB
+dist/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2       11.23 kB
+dist/assets/fraunces-vietnamese-wght-normal-CnvboYUG.woff2   11.57 kB
+dist/assets/fraunces-vietnamese-wght-italic-BicUS2cM.woff2   12.94 kB
+dist/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2        18.74 kB
+dist/assets/inter-greek-wght-normal-CkhJZR-_.woff2           18.99 kB
+dist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2    25.96 kB
+dist/assets/fraunces-latin-ext-wght-normal-Ca2vKHc0.woff2    33.58 kB
+dist/assets/fraunces-latin-wght-normal-ukD16Tqj.woff2        36.62 kB
+dist/assets/fraunces-latin-ext-wght-italic-BfTTTDIL.woff2    40.52 kB
+dist/assets/fraunces-latin-wght-italic-Py8at3oI.woff2        45.65 kB
+dist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2           48.25 kB
+dist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2       85.06 kB
+dist/assets/style-DZg0cNaY.css                               34.80 kB Γöé gzip:  7.34 kB
+dist/assets/index-C5X7W80r.js                               271.77 kB Γöé gzip: 83.98 kB
+
+[32mΓ£ô built in 2.98s[39m
+[36mvite v8.4.1 [32mbuilding ssr environment for production...[36m[39m
+transforming...
+Γ£ô 26 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-server/entry-server.js  61.51 kB Γöé gzip: 14.38 kB
+
+[32mΓ£ô built in 142ms[39m
+Prerendered dist/index.html (55.0 KB), wrote sitemap.xml and robots.txt for https://example.com.

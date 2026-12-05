@@ -1,0 +1,506 @@
+{
+  "desktop": {
+    "metrics": {
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflow": [],
+      "h1": "Dr. Gabriel Akwashiki Andzutsi",
+      "sections": [
+        "home",
+        "about",
+        "research",
+        "publications",
+        "book",
+        "teaching",
+        "education",
+        "resources",
+        "contact"
+      ],
+      "navToggle": "none",
+      "navLinks": "block",
+      "pubs": 3,
+      "email": "mailto:akwashandzutsi7@gmail.com"
+    },
+    "accessibility": {
+      "lang": "en",
+      "title": "Dr. Gabriel Akwashiki Andzutsi | Economics Educator & Researcher",
+      "mainLandmark": true,
+      "skipLink": "#main",
+      "h1Count": 1,
+      "images": [
+        {
+          "src": "/portrait.jpg",
+          "alt": "Dr. Gabriel Akwashiki Andzutsi wearing doctoral academic dress",
+          "naturalWidth": 944,
+          "naturalHeight": 1125,
+          "complete": true
+        }
+      ],
+      "imagesMissingAlt": 0,
+      "unlabeledInputs": [],
+      "unnamedControls": [],
+      "duplicateIds": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dr. Gabriel Akwashiki Andzutsi"
+        },
+        {
+          "level": 2,
+          "text": "A research-led approach to Economics education."
+        },
+        {
+          "level": 2,
+          "text": "Seven themes across economics, teaching and assessment."
+        },
+        {
+          "level": 3,
+          "text": "Economics Education"
+        },
+        {
+          "level": 3,
+          "text": "Instructional Strategies and Concept Mapping"
+        },
+        {
+          "level": 3,
+          "text": "Educational Measurement and Assessment"
+        },
+        {
+          "level": 3,
+          "text": "Mathematical Economics"
+        },
+        {
+          "level": 3,
+          "text": "Educational Technology and E-learning"
+        },
+        {
+          "level": 3,
+          "text": "Human Capital Development"
+        },
+        {
+          "level": 3,
+          "text": "Education, Income and Economic Outcomes"
+        },
+        {
+          "level": 2,
+          "text": "Research and publications."
+        },
+        {
+          "level": 3,
+          "text": "Effect of Concept Mapping Instructional Strategy on Secondary School S"
+        },
+        {
+          "level": 4,
+          "text": "Reported methodology"
+        },
+        {
+          "level": 4,
+          "text": "Reported findings"
+        },
+        {
+          "level": 3,
+          "text": "Impact of Educational Attainment on the Income Level of Civil Servants"
+        },
+        {
+          "level": 4,
+          "text": "Reported methodology"
+        },
+        {
+          "level": 4,
+          "text": "Reported findings"
+        },
+        {
+          "level": 3,
+          "text": "Effect of Changes in Item-Sequence on Students Academic Achievement in"
+        },
+        {
+          "level": 4,
+          "text": "Reported methodology"
+        },
+        {
+          "level": 4,
+          "text": "Reported findings"
+        },
+        {
+          "level": 2,
+          "text": "Books and academic resources."
+        },
+        {
+          "level": 3,
+          "text": "An Introduction to Mathematics for Economics Made Easy"
+        },
+        {
+          "level": 2,
+          "text": "Supporting students through clear economics."
+        },
+        {
+          "level": 3,
+          "text": "Economics Education"
+        },
+        {
+          "level": 3,
+          "text": "Mathematical Economics"
+        },
+        {
+          "level": 3,
+          "text": "Instructional Methods"
+        },
+        {
+          "level": 3,
+          "text": "Educational Assessment"
+        },
+        {
+          "level": 3,
+          "text": "Student Learning"
+        },
+        {
+          "level": 3,
+          "text": "Teaching record"
+        },
+        {
+          "level": 2,
+          "text": "What is documented, listed and still awaiting confirmation."
+        },
+        {
+          "level": 3,
+          "text": "Nasarawa State University, Keffi"
+        },
+        {
+          "level": 3,
+          "text": "Qualification status"
+        },
+        {
+          "level": 3,
+          "text": "Reported affiliation"
+        },
+        {
+          "level": 2,
+          "text": "A space for curious minds."
+        },
+        {
+          "level": 3,
+          "text": "Resources are being prepared"
+        },
+        {
+          "level": 3,
+          "text": "Economics learning resources"
+        },
+        {
+          "level": 3,
+          "text": "Mathematical Economics"
+        },
+        {
+          "level": 3,
+          "text": "Study materials"
+        },
+        {
+          "level": 3,
+          "text": "Research guidance"
+        },
+        {
+          "level": 3,
+          "text": "Academic writing"
+        },
+        {
+          "level": 3,
+          "text": "Assessment resources"
+        },
+        {
+          "level": 2,
+          "text": "Start an academic conversation."
+        },
+        {
+          "level": 3,
+          "text": "Send an enquiry"
+        }
+      ]
+    },
+    "interaction": {
+      "menuOpen": {
+        "expanded": "true",
+        "links": "block"
+      },
+      "menuClosed": {
+        "expanded": "false",
+        "links": "block"
+      },
+      "filter": {
+        "pressed": "true",
+        "count": 1,
+        "live": "Showing 1 publication from 2025."
+      },
+      "validation": {
+        "errors": 3,
+        "status": "Please check the highlighted fields and try again.",
+        "invalid": 3,
+        "focused": "contact-name"
+      }
+    },
+    "contentHeight": 11117,
+    "viewportScreenshot": "docs/desktop-viewport.png",
+    "fullScreenshot": "docs/desktop-full.png",
+    "portraitScreenshot": "docs/desktop-portrait.png",
+    "contactScreenshot": "docs/desktop-contact.png",
+    "footerScreenshot": "docs/desktop-footer.png"
+  },
+  "mobile": {
+    "metrics": {
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": [],
+      "h1": "Dr. Gabriel Akwashiki Andzutsi",
+      "sections": [
+        "home",
+        "about",
+        "research",
+        "publications",
+        "book",
+        "teaching",
+        "education",
+        "resources",
+        "contact"
+      ],
+      "navToggle": "flex",
+      "navLinks": "none",
+      "pubs": 3,
+      "email": "mailto:akwashandzutsi7@gmail.com"
+    },
+    "accessibility": {
+      "lang": "en",
+      "title": "Dr. Gabriel Akwashiki Andzutsi | Economics Educator & Researcher",
+      "mainLandmark": true,
+      "skipLink": "#main",
+      "h1Count": 1,
+      "images": [
+        {
+          "src": "/portrait.jpg",
+          "alt": "Dr. Gabriel Akwashiki Andzutsi wearing doctoral academic dress",
+          "naturalWidth": 944,
+          "naturalHeight": 1125,
+          "complete": true
+        }
+      ],
+      "imagesMissingAlt": 0,
+      "unlabeledInputs": [],
+      "unnamedControls": [],
+      "duplicateIds": [],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dr. Gabriel Akwashiki Andzutsi"
+        },
+        {
+          "level": 2,
+          "text": "A research-led approach to Economics education."
+        },
+        {
+          "level": 2,
+          "text": "Seven themes across economics, teaching and assessment."
+        },
+        {
+          "level": 3,
+          "text": "Economics Education"
+        },
+        {
+          "level": 3,
+          "text": "Instructional Strategies and Concept Mapping"
+        },
+        {
+          "level": 3,
+          "text": "Educational Measurement and Assessment"
+        },
+        {
+          "level": 3,
+          "text": "Mathematical Economics"
+        },
+        {
+          "level": 3,
+          "text": "Educational Technology and E-learning"
+        },
+        {
+          "level": 3,
+          "text": "Human Capital Development"
+        },
+        {
+          "level": 3,
+          "text": "Education, Income and Economic Outcomes"
+        },
+        {
+          "level": 2,
+          "text": "Research and publications."
+        },
+        {
+          "level": 3,
+          "text": "Effect of Concept Mapping Instructional Strategy on Secondary School S"
+        },
+        {
+          "level": 4,
+          "text": "Reported methodology"
+        },
+        {
+          "level": 4,
+          "text": "Reported findings"
+        },
+        {
+          "level": 3,
+          "text": "Impact of Educational Attainment on the Income Level of Civil Servants"
+        },
+        {
+          "level": 4,
+          "text": "Reported methodology"
+        },
+        {
+          "level": 4,
+          "text": "Reported findings"
+        },
+        {
+          "level": 3,
+          "text": "Effect of Changes in Item-Sequence on Students Academic Achievement in"
+        },
+        {
+          "level": 4,
+          "text": "Reported methodology"
+        },
+        {
+          "level": 4,
+          "text": "Reported findings"
+        },
+        {
+          "level": 2,
+          "text": "Books and academic resources."
+        },
+        {
+          "level": 3,
+          "text": "An Introduction to Mathematics for Economics Made Easy"
+        },
+        {
+          "level": 2,
+          "text": "Supporting students through clear economics."
+        },
+        {
+          "level": 3,
+          "text": "Economics Education"
+        },
+        {
+          "level": 3,
+          "text": "Mathematical Economics"
+        },
+        {
+          "level": 3,
+          "text": "Instructional Methods"
+        },
+        {
+          "level": 3,
+          "text": "Educational Assessment"
+        },
+        {
+          "level": 3,
+          "text": "Student Learning"
+        },
+        {
+          "level": 3,
+          "text": "Teaching record"
+        },
+        {
+          "level": 2,
+          "text": "What is documented, listed and still awaiting confirmation."
+        },
+        {
+          "level": 3,
+          "text": "Nasarawa State University, Keffi"
+        },
+        {
+          "level": 3,
+          "text": "Qualification status"
+        },
+        {
+          "level": 3,
+          "text": "Reported affiliation"
+        },
+        {
+          "level": 2,
+          "text": "A space for curious minds."
+        },
+        {
+          "level": 3,
+          "text": "Resources are being prepared"
+        },
+        {
+          "level": 3,
+          "text": "Economics learning resources"
+        },
+        {
+          "level": 3,
+          "text": "Mathematical Economics"
+        },
+        {
+          "level": 3,
+          "text": "Study materials"
+        },
+        {
+          "level": 3,
+          "text": "Research guidance"
+        },
+        {
+          "level": 3,
+          "text": "Academic writing"
+        },
+        {
+          "level": 3,
+          "text": "Assessment resources"
+        },
+        {
+          "level": 2,
+          "text": "Start an academic conversation."
+        },
+        {
+          "level": 3,
+          "text": "Send an enquiry"
+        }
+      ]
+    },
+    "interaction": {
+      "menuOpen": {
+        "expanded": "true",
+        "links": "block"
+      },
+      "menuClosed": {
+        "expanded": "false",
+        "links": "none"
+      },
+      "bodyLocked": true,
+      "escapeClose": {
+        "expanded": "false",
+        "locked": false
+      },
+      "linkClose": {
+        "expanded": "false",
+        "hash": "#home"
+      },
+      "filter": {
+        "pressed": "true",
+        "count": 1,
+        "live": "Showing 1 publication from 2025."
+      },
+      "validation": {
+        "errors": 3,
+        "status": "Please check the highlighted fields and try again.",
+        "invalid": 3,
+        "focused": "contact-name"
+      }
+    },
+    "contentHeight": 18261,
+    "viewportScreenshot": "docs/mobile-viewport.png",
+    "fullScreenshot": "docs/mobile-full.png",
+    "portraitScreenshot": "docs/mobile-portrait.png",
+    "contactScreenshot": "docs/mobile-contact.png",
+    "footerScreenshot": "docs/mobile-footer.png"
+  },
+  "consoleErrors": []
+}

@@ -1,0 +1,11 @@
+
+> gabriel-andzutsi-academic-website@1.0.0 check
+> node scripts/check-content.mjs
+
+Content checks
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+ΓÇó Rendered HTML size: 55.0 KB
+ΓÇó Internal anchor targets checked: 13
+ΓÇó External links checked for rel attributes: 4
+
+Γ£ô All content and structural checks passed.

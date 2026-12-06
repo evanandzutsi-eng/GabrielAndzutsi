@@ -34,4 +34,4 @@ export const teachingAreas: TeachingArea[] = [
 ];
 
 export const teachingNote =
-  "Specific courses, student levels, teaching appointments and the length of teaching experience have not been confirmed and are intentionally not listed. The areas above describe subjects reflected in documented research, not a confirmed teaching record.";
+  "The five areas describe subjects reflected in his documented research. Specific courses, student levels and teaching appointment details are not published here.";

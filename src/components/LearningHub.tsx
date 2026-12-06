@@ -37,7 +37,7 @@ export function LearningHub() {
               A space for <em>curious minds.</em>
             </>
           }
-          intro="A resource area designed to grow into a practical student hub once materials are reviewed and approved."
+          intro="A student resource area covering Economics, Mathematical Economics, research guidance and academic writing."
         />
 
         <div className="hub-banner">
@@ -45,7 +45,7 @@ export function LearningHub() {
             <Library size={26} strokeWidth={1.5} />
           </div>
           <div>
-            <h3>Resources are being prepared</h3>
+            <h3>About this hub</h3>
             <p>{learningHubNote}</p>
           </div>
           <a
@@ -66,7 +66,6 @@ export function LearningHub() {
               <article className="learning-card" key={category.title}>
                 <div className="learning-card__top">
                   <Icon aria-hidden="true" size={21} strokeWidth={1.5} />
-                  <span className="tag tag--outline">{category.status}</span>
                 </div>
                 <h3>{category.title}</h3>
                 <p>{category.description}</p>

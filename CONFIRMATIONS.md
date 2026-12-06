@@ -26,6 +26,7 @@ This register separates what is documented, what is publicly listed but unverifi
 | Email: `akwashandzutsi7@gmail.com` | Documented source | Listed in the 2024 journal article; displayed per project instruction | Top bar, Contact, structured data |
 | Telephone: +234 807 457 0809 | Supplied by project owner | Provided on 6 December 2026 for publication as a click-to-call link; WhatsApp link approved the same day | Contact, structured data |
 | LinkedIn profile URL | Supplied by project owner | `ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307` | Contact, structured data |
+| Attribution of site content | Supplied by project owner | Confirmed on 6 December 2026 that content attributed to him is approved; editorial disclaimers on the hero introduction, perspective quote and research themes were removed | Hero, About, Research interests |
 
 ### Publication records
 
@@ -116,7 +117,7 @@ The site now displays the supplied cover and the printed details for *Intermedia
 
 ### Student learning hub
 
-- [ ] Whether the hub should remain “in preparation”.
+- [x] Student hub: status labels removed; the page states that no materials are published yet.
 - [ ] Which resources, if any, will be published.
 - [ ] Whether access is public or restricted.
 - [ ] Copyright/permission status for every file.
@@ -169,7 +170,7 @@ Resolve or explicitly accept the following before publishing:
 > 5. The publication year, edition and page count for *Intermediate Macroeconomics*; the cover, title, authors, publisher and ISBN are already supplied.
 > 6. Whether the supplied portrait may be published, whether a photographer credit is required, and whether the current crop is acceptable.
 > 7. Whether the teaching areas and research interests are accurate.
-> 8. Whether the student hub should remain “in preparation”.
+> 8. Whether the student hub should keep its current categories or be expanded with published materials.
 > 9. Whether you want to keep the free `gabrielandzutsi.vercel.app` address or connect a custom domain.
 
 Do not convert any answer into public copy until it is confirmed in writing.

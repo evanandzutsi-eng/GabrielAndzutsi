@@ -36,7 +36,6 @@ export type TeachingArea = {
 export type LearningCategory = {
   title: string;
   description: string;
-  status: string;
 };
 
 export type Book = {
@@ -49,8 +48,6 @@ export type Book = {
   coverAlt: string;
   description: string;
   source: string;
-  status: string;
-  pendingDetails: string[];
   earlierTitle?: string;
   earlierNote?: string;
 };

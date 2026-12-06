@@ -22,7 +22,6 @@ export function About() {
             <div className="perspective">
               <Quote aria-hidden="true" size={26} />
               <blockquote>{profile.perspective.quote}</blockquote>
-              <p>{profile.perspective.note}</p>
             </div>
 
             <dl className="facts">

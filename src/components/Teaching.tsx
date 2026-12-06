@@ -29,7 +29,7 @@ export function Teaching() {
               Supporting students through <em>clear economics.</em>
             </>
           }
-          intro="Teaching areas reflected in documented research, with unconfirmed details deliberately left open."
+          intro="Teaching areas reflected in his documented research and publications."
         />
 
         <div className="teaching__grid">

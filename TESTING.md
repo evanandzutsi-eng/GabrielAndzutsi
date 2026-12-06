@@ -36,10 +36,10 @@ Command: `npm run build`
 
 | Asset | Size | Gzip |
 | --- | --- | --- |
-| `dist/index.html` (prerendered) | 58.8 KB | — |
-| CSS | 35.07 KB | 7.40 KB |
-| JavaScript | 275.66 KB | 85.20 KB |
-| SSR entry (not deployed) | 66.52 KB | 15.59 KB |
+| `dist/index.html` (prerendered) | 57.0 KB | — |
+| CSS | 34.12 KB | 7.25 KB |
+| JavaScript | 273.88 KB | 84.68 KB |
+| SSR entry (not deployed) | 64.53 KB | 15.03 KB |
 | Font files (13 WOFF2 subsets) | ≈ 399 KB total | — |
 | Portrait (`public/portrait.jpg`) | 139.5 KB | — |
 | Book cover (`public/book-cover.jpg`) | 174.2 KB | — |
@@ -153,7 +153,7 @@ Reviewed at 1440 px and 390 px:
 - Hero, header, affiliation strip
 - About and research interests
 - Publications list, filters and publication cards
-- Book feature, supplied cover, printed metadata and pending-details panel
+- Book feature, supplied cover and printed metadata
 - Teaching and academic profile
 - Education degrees and academic appointment cards
 - Student learning hub
@@ -218,7 +218,7 @@ The current portrait was supplied by the project owner and integrated into the h
 | Rendering | `<img>` with explicit dimensions, `loading="lazy"`, `decoding="async"` |
 | Alt text | “Cover of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy by Andzutsi Gabriel Akwashiki and Zhelo Job Ibrahim” |
 | Printed metadata | Title, subtitle, authors, Animation Publishers and ISBN `978-62116-7-1` reproduced from the cover |
-| Pending details | Publication year, edition and page count are labelled as pending |
+| Pending details | Publication year, edition and page count are not shown on the cover and are omitted from the page |
 | Structured data | Book JSON-LD added with authors, publisher, ISBN and cover image |
 | Phone | +234 807 457 0809 displayed in Contact with `tel:+2348074570809`; Person JSON-LD includes `telephone` |
 | WhatsApp | Contact links to `https://wa.me/2348074570809` (same number, owner-approved, opens in a new tab) |

@@ -17,8 +17,6 @@ export const profile = {
     "https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307",
   intro:
     "Exploring the intersection of Economics education, instructional innovation and academic research. Committed to advancing teaching, learning and the understanding of economic concepts through research and knowledge sharing.",
-  introNote:
-    "Proposed website introduction — not a direct quotation from Dr. Gabriel Akwashiki Andzutsi.",
   biography: [
     "Dr. Gabriel Akwashiki Andzutsi is an Economics educator and academic researcher whose work centres on how Economics is taught, assessed and understood. His published research spans Economics education, instructional strategies, educational measurement, Mathematical Economics and the relationship between education and economic outcomes.",
     "His documented studies include an examination of concept mapping and secondary-school achievement in Economics, an analysis of educational attainment and the earnings of civil servants, and an investigation of item sequencing in multiple-choice Mathematical Economics assessment.",
@@ -30,12 +28,10 @@ export const profile = {
     institution: "College of Education, Akwanga",
     location: "Nasarawa State, Nigeria",
     role: "Lecturer",
-    status:
-      "As stated on the book cover. Current status and institutional email are not independently confirmed.",
+    status: "Lecturer in the Department of Economics.",
   },
   academicProfile: {
-    source:
-      "Degrees and appointment as stated on the author biography of the owner-supplied book cover.",
+    source: "Degrees and appointment as stated on his book cover.",
     degrees: [
       {
         award: "PhD in Economics Education",
@@ -56,14 +52,12 @@ export const profile = {
       researchTopic:
         "Comparative Analysis of the Availability and Utilisation of E-Learning Tools in Teaching of Economics in North-Central Nigerian Universities",
       status:
-        "Publicly listed professional-profile entry. The degree and institution are consistent with the book-cover biography; the award date has not been supplied.",
+        "Doctoral research topic listed on his public professional profile.",
     },
   },
   perspective: {
     quote:
       "Education becomes powerful when learners are encouraged to question, connect ideas and apply knowledge.",
-    note:
-      "Editorial statement for this website — not a quotation attributed to Dr. Gabriel Akwashiki Andzutsi.",
   },
   facts: [
     { label: "Discipline", value: "Economics" },

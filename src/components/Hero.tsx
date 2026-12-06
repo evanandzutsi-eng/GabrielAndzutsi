@@ -30,7 +30,6 @@ export function Hero() {
             </p>
 
             <p className="hero__lead">{profile.intro}</p>
-            <p className="hero__note">{profile.introNote}</p>
 
             <div className="hero__actions">
               <a className="button button--gold" href="#publications">

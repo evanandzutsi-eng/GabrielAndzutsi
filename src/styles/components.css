@@ -216,25 +216,7 @@
   color: var(--navy-900);
 }
 
-.perspective p {
-  font-size: 0.7rem;
-  line-height: 1.7;
-  color: var(--muted);
-}
-
-/* ── Empty states ──────────────────────────────────────── */
-.empty-state {
-  padding: 20px;
-  border: 1px dashed var(--line-strong);
-  background: var(--cream-50);
-}
-
-.empty-state p {
-  font-size: 0.79rem;
-  line-height: 1.7;
-  color: var(--muted);
-}
-
+/* ── Status notes ──────────────────────────────────────── */
 .status-note {
   margin-top: 16px;
   padding-top: 12px;

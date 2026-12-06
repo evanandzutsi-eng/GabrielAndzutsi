@@ -68,4 +68,4 @@ export const researchInterests: ResearchInterest[] = [
 ];
 
 export const researchNote =
-  "These research themes are editorial categories drawn from the documented publications and the publicly listed research topic. They are not presented as a verbatim statement of interests supplied by Dr. Gabriel Akwashiki Andzutsi and remain subject to his approval.";
+  "Research themes drawn from the subjects of his documented publications and his listed postgraduate research topic.";

@@ -44,8 +44,9 @@ export function Footer() {
         </div>
 
         <p className="footer__disclaimer">
-          Content is compiled from publicly available academic records. Details
-          marked “awaiting confirmation” are not verified. Last reviewed{" "}
+          Personal academic website of {profile.displayName}. Content is
+          supplied or approved by the owner; publication records are compiled
+          from the publishers&rsquo; published records. Last reviewed{" "}
           {siteConfig.lastReviewed}.
         </p>
       </div>

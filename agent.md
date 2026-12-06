@@ -25,13 +25,13 @@ The site is built and ready to deploy, but it is **not yet deployed**. Several p
 | `src/data/publications.ts` | The three documented publication records |
 | `src/data/researchInterests.ts` | Seven research themes |
 | `src/data/teaching.ts` | Teaching areas reflected in research |
-| `src/data/learning.ts` | Book record (cover, printed metadata, pending details) and learning-hub categories |
+| `src/data/learning.ts` | Book record (cover, printed metadata) and learning-hub categories |
 | `src/config.ts` | Public env configuration |
 | `src/lib/contact.ts` | Validation and `mailto:` construction |
 | `src/components/Portrait.tsx` | Hero portrait image, alt text and caption |
 | `public/portrait.jpg` | Owner-supplied doctoral portrait (1099 × 1280) |
 | `public/book-cover.jpg` | Owner-supplied front cover of *Intermediate Macroeconomics* (754 × 1010) |
-| `src/components/BookSection.tsx` | Book cover, printed metadata, status and pending details |
+| `src/components/BookSection.tsx` | Book cover and printed metadata |
 | `src/components/Contact.tsx` | Contact form, email/phone/LinkedIn methods and delivery states |
 | `src/components/StructuredData.tsx` | WebSite, Book and ScholarlyArticle JSON-LD |
 | `index.html` | Base metadata, Person JSON-LD, Vite entry |
@@ -61,6 +61,7 @@ This is a real person's professional record. Never invent or silently upgrade a 
 - **Name and title:** displayed as “Dr. Gabriel Akwashiki Andzutsi”. The “Dr.” title was supplied by the site owner. Following the owner's approval on 6 December 2026, the Education section publishes the degrees stated on the book cover: PhD in Economics Education (Nasarawa State University, Keffi), M.Sc. in Economics Education (University of Jos) and B.Sc. Ed. in Economics (Nasarawa State University, Keffi). Award dates are unknown; do not invent them.
 - **Portrait:** the hero uses the owner-supplied photograph `public/portrait.jpg` (1099 × 1280) with descriptive alt text. Do not replace it with a stock or generated likeness.
 - **Telephone:** +234 807 457 0809, supplied by the owner for publication as a click-to-call link, with an approved WhatsApp link (`https://wa.me/2348074570809`) to the same number. Do not add other messaging links without confirmation.
+- **Attribution:** on 6 December 2026 the owner confirmed that the site content may be attributed to him. The hero introduction, perspective quote and research themes are presented without “editorial” or “proposed” disclaimers. Do not reintroduce those notes. Facts that were never supplied (award dates, book year, edition, page count) are omitted rather than invented.
 - **Affiliation:** Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. The “Lecturer” rank is published from the book cover; the current status and institutional email remain unconfirmed.
 - **Email:** `akwashandzutsi7@gmail.com`, taken from the 2024 journal article and configurable through `VITE_CONTACT_EMAIL`. The site notes its source.
 - **LinkedIn:** `https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307`, shown as a professional profile.

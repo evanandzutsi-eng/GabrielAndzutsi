@@ -189,7 +189,7 @@
         },
         {
           "level": 3,
-          "text": "Resources are being prepared"
+          "text": "About this hub"
         },
         {
           "level": 3,
@@ -246,7 +246,7 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 11479,
+    "contentHeight": 11174,
     "viewportScreenshot": "docs/desktop-viewport.png",
     "fullScreenshot": "docs/desktop-full.png",
     "portraitScreenshot": "docs/desktop-portrait.png",
@@ -446,7 +446,7 @@
         },
         {
           "level": 3,
-          "text": "Resources are being prepared"
+          "text": "About this hub"
         },
         {
           "level": 3,
@@ -512,7 +512,7 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 18821,
+    "contentHeight": 18222,
     "viewportScreenshot": "docs/mobile-viewport.png",
     "fullScreenshot": "docs/mobile-full.png",
     "portraitScreenshot": "docs/mobile-portrait.png",

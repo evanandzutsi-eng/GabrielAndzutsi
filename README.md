@@ -24,7 +24,8 @@ A single-page academic portfolio for **Dr. Gabriel Akwashiki Andzutsi**, an Econ
 - Owner-supplied doctoral portrait integrated into the hero with descriptive alternative text
 - Owner-supplied book cover for *Intermediate Macroeconomics* with title, authors, publisher and ISBN reproduced from the printed cover; publication year left pending
 - Click-to-call telephone number in the contact section, alongside email and LinkedIn
-- Academic profile section separating **documented**, **publicly listed but unconfirmed** and **awaiting confirmation** information
+- Education section publishing the degrees and lectureship stated on the owner-supplied book cover, with award dates marked as not supplied
+- Academic profile section separating **owner-supplied**, **documented**, **publicly listed but unconfirmed** and **awaiting confirmation** information
 - Contact form with client-side validation:
   - default mode prepares an email in the visitor's own mail application (`mailto:`)
   - optional HTTP endpoint mode for real form delivery
@@ -182,13 +183,13 @@ No custom domain has been purchased. The public contact email and LinkedIn profi
 This is a real person's professional website. The project follows strict rules:
 
 - No invented qualifications, degree titles, academic ranks, employment history, awards, memberships, grants, citations, metrics, testimonials or contact details.
-- The “Dr.” title was supplied by the site owner. The supplied book cover states a PhD in Economics Education from Nasarawa State University, Keffi and a lectureship at the College of Education, Akwanga; those details have not yet been added to the profile pending confirmation, so the education section still marks them as pending.
+- The “Dr.” title was supplied by the site owner. Following owner approval on 6 December 2026, the Education section publishes the degree titles and institutions stated on the book cover: PhD in Economics Education (Nasarawa State University, Keffi), M.Sc. in Economics Education (University of Jos) and B.Sc. Ed. in Economics (Nasarawa State University, Keffi). Award dates and certificates have not been supplied.
 - The hero portrait is the owner-supplied photograph. It must not be replaced with a stock or generated likeness.
 - Publication records are limited to the three documented works and are labelled with their reported methodology and findings.
 - The book cover for *Intermediate Macroeconomics* was supplied by the owner. Title, subtitle, authorship, publisher and ISBN are reproduced from the printed cover. The publication year, edition and page count are not shown and remain pending.
 - *An Introduction to Mathematics for Economics Made Easy* is still presented only as identified in a 2020 author biography, with its publication details pending.
 - The telephone number was supplied by the owner for the site. It is published as a click-to-call link in the contact section.
-- The affiliation is labelled **reported** and **awaiting confirmation**.
+- The “Lecturer, Department of Economics, College of Education, Akwanga” appointment is published from the book-cover biography after owner approval. Current status and institutional email remain unconfirmed.
 - Research interests and teaching areas are editorial summaries of documented work, not claims of an official list or a confirmed teaching record.
 - The site is a personal academic portfolio, not an official College of Education, Akwanga website.
 

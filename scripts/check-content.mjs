@@ -119,6 +119,22 @@ check(
   "Click-to-call phone link is missing from the output.",
 );
 check(
+  html.includes("PhD in Economics Education"),
+  "The PhD qualification supplied on the book cover is missing.",
+);
+check(
+  html.includes("Nasarawa State University, Keffi"),
+  "Nasarawa State University, Keffi is missing from the education content.",
+);
+check(
+  html.includes("University of Jos"),
+  "University of Jos is missing from the education content.",
+);
+check(
+  html.includes("Lecturer"),
+  "The lectureship supplied on the book cover is missing.",
+);
+check(
   !html.includes("Cover to be confirmed"),
   "The old book-cover placeholder text remains in the output.",
 );
@@ -150,7 +166,6 @@ publicationLinks.forEach((url) => {
 
 const forbiddenClaims = [
   "Professor",
-  "PhD in",
   "Google Scholar",
   "ORCID",
   "Scopus",

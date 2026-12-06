@@ -188,6 +188,14 @@
     gap: 24px;
   }
 
+  .edu-card--main {
+    padding: 28px;
+  }
+
+  .edu-card--main h3 {
+    font-size: 1.65rem;
+  }
+
   .affiliation-strip__inner {
     grid-template-columns: 1fr;
     gap: 10px;

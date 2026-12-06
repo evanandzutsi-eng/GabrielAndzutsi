@@ -36,16 +36,16 @@ Command: `npm run build`
 
 | Asset | Size | Gzip |
 | --- | --- | --- |
-| `dist/index.html` (prerendered) | 56.9 KB | — |
-| CSS | 34.50 KB | 7.30 KB |
-| JavaScript | 273.79 KB | 84.62 KB |
-| SSR entry (not deployed) | 63.97 KB | 14.96 KB |
+| `dist/index.html` (prerendered) | 57.7 KB | — |
+| CSS | 35.07 KB | 7.40 KB |
+| JavaScript | 274.50 KB | 84.76 KB |
+| SSR entry (not deployed) | 65.01 KB | 15.12 KB |
 | Font files (13 WOFF2 subsets) | ≈ 399 KB total | — |
 | Portrait (`public/portrait.jpg`) | 139.5 KB | — |
 | Book cover (`public/book-cover.jpg`) | 174.2 KB | — |
 | Social image (`public/og-image.png`) | 329.5 KB | — |
 
-The pre-prerender HTML shell is 4.39 KB. Fonts are self-hosted and split by subset; browsers fetch only the subsets they need.
+The pre-prerender HTML shell is 4.42 KB. Fonts are self-hosted and split by subset; browsers fetch only the subsets they need.
 
 ## 3. Content and structural checks
 
@@ -70,6 +70,8 @@ Result: **Pass**
 - Old "Approved portrait to be added" placeholder text absent
 - Owner-supplied book cover referenced at `/book-cover.jpg` with the expected alt text
 - Printed book metadata present: *Intermediate Macroeconomics*, Animation Publishers and ISBN `978-62116-7-1`
+- Published degrees present: PhD in Economics Education, Nasarawa State University, Keffi; University of Jos
+- Published appointment present: “Lecturer”
 - Click-to-call link `tel:+2348074570809` present
 - Old "Cover to be confirmed" placeholder text absent
 - Forbidden-claim guardrails pass (no “Professor”, “PhD in”, “Google Scholar”, “ORCID”, “Scopus”, “ResearchGate”, “award-winning” or “years of experience”)
@@ -152,6 +154,7 @@ Reviewed at 1440 px and 390 px:
 - Publications list, filters and publication cards
 - Book feature, supplied cover, printed metadata and pending-details panel
 - Teaching and academic profile
+- Education degrees and academic appointment cards
 - Student learning hub
 - Contact details, including the click-to-call phone number, and form
 - Footer
@@ -163,12 +166,16 @@ Artifacts:
 - `docs/desktop-full.png`
 - `docs/desktop-portrait.png`
 - `docs/desktop-book.png`
+- `docs/desktop-education.png`
+- `docs/desktop-education-full.png`
 - `docs/desktop-contact.png`
 - `docs/desktop-footer.png`
 - `docs/mobile-viewport.png`
 - `docs/mobile-full.png`
 - `docs/mobile-portrait.png`
 - `docs/mobile-book.png`
+- `docs/mobile-education.png`
+- `docs/mobile-education-full.png`
 - `docs/mobile-contact.png`
 - `docs/mobile-footer.png`
 - `docs/mobile-menu-open.png`
@@ -199,7 +206,7 @@ Issues found and fixed during review:
 
 The current portrait was supplied by the project owner and integrated into the hero on 6 December 2026. Publication rights, credit and final crop confirmation remain in `CONFIRMATIONS.md`.
 
-## 8. Book cover and phone integration
+## 8. Book cover, credentials and phone integration
 
 | Check | Result |
 | --- | --- |
@@ -213,7 +220,10 @@ The current portrait was supplied by the project owner and integrated into the h
 | Pending details | Publication year, edition and page count are labelled as pending |
 | Structured data | Book JSON-LD added with authors, publisher, ISBN and cover image |
 | Phone | +234 807 457 0809 displayed in Contact with `tel:+2348074570809`; Person JSON-LD includes `telephone` |
-| Lazy loading | The automated audit forces image loading before measuring; no console errors or layout shift observed |
+| Qualifications | PhD in Economics Education (Nasarawa State University, Keffi), M.Sc. in Economics Education (University of Jos) and B.Sc. Ed. in Economics (Nasarawa State University, Keffi) published after owner approval; award dates marked as not supplied |
+| Appointment | “Lecturer, Department of Economics, College of Education, Akwanga” published from the same book-cover biography; current status and institutional email marked unconfirmed |
+| Structured data | Person JSON-LD includes `alumniOf` for both universities |
+| Lazy loading | The automated audit forces image loading before measuring and before the full-page capture; no console errors or layout shift observed |
 
 ## 9. SEO and metadata
 

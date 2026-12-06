@@ -916,6 +916,7 @@
 .education__grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
   gap: 18px;
 }
 
@@ -996,6 +997,41 @@
   font-size: 0.85rem;
   line-height: 1.8;
   color: var(--ink-600);
+}
+
+.edu-degrees {
+  display: grid;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.edu-degrees li {
+  display: grid;
+  gap: 3px;
+  padding-left: 14px;
+  border-left: 2px solid var(--gold-400);
+}
+
+.edu-degrees__award {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--navy-900);
+}
+
+.edu-degrees__institution {
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.edu-card__source {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.72rem !important;
+  line-height: 1.65 !important;
+  color: var(--muted) !important;
 }
 
 .education__side {

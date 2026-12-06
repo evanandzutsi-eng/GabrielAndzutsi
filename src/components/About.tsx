@@ -45,12 +45,14 @@ export function About() {
             <p className="about__statement">{profile.researchStatement}</p>
 
             <div className="affiliation-note">
-              <span className="tag">Reported affiliation</span>
+              <span className="tag">Academic appointment</span>
               <p>
                 <strong>
-                  {profile.affiliation.department},{" "}
-                  {profile.affiliation.institution}
+                  {profile.affiliation.role},{" "}
+                  {profile.affiliation.department}
                 </strong>
+                <br />
+                {profile.affiliation.institution}
                 <br />
                 {profile.affiliation.location}
               </p>

@@ -176,11 +176,12 @@ export function Contact() {
                 <MapPin size={20} strokeWidth={1.6} />
               </span>
               <span>
-                <small>Reported affiliation</small>
+                <small>Academic appointment</small>
                 <strong>
-                  Department of Economics, College of Education, Akwanga
+                  Lecturer, Department of Economics, College of Education,
+                  Akwanga
                 </strong>
-                <em>Awaiting confirmation</em>
+                <em>As stated on the book cover</em>
               </span>
             </div>
           </div>

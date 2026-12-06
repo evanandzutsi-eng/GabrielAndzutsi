@@ -4,7 +4,8 @@ import { SectionHeading } from "./SectionHeading";
 
 export function Education() {
   const { academicProfile } = profile;
-  const { postgraduate } = academicProfile;
+  const { degrees, postgraduate } = academicProfile;
+  const doctorate = degrees[0];
 
   return (
     <section
@@ -18,22 +19,22 @@ export function Education() {
           eyebrow="Academic profile & education"
           title={
             <>
-              What is documented, listed and still <em>awaiting confirmation.</em>
+              Degrees, research and <em>academic appointment.</em>
             </>
           }
-          intro="A clear separation between publicly listed profile information and verified academic credentials."
+          intro="Credentials stated on the owner-supplied book cover, alongside publicly listed research information."
         />
 
         <div className="education__grid">
           <article className="edu-card edu-card--main">
             <div className="edu-card__head">
-              <span className="tag">Publicly listed · unconfirmed</span>
+              <span className="tag">Owner-supplied · book cover</span>
               <GraduationCap aria-hidden="true" size={24} strokeWidth={1.5} />
             </div>
-            <h3>{postgraduate.institution}</h3>
-            <p className="edu-card__period">{postgraduate.period}</p>
+            <h3>{doctorate.award}</h3>
+            <p className="edu-card__period">{doctorate.institution}</p>
 
-            <p className="edu-card__label">Listed research topic</p>
+            <p className="edu-card__label">Doctoral research topic</p>
             <p className="edu-card__topic">{postgraduate.researchTopic}</p>
             <p className="status-note">{postgraduate.status}</p>
           </article>
@@ -41,21 +42,31 @@ export function Education() {
           <div className="education__side">
             <article className="edu-card">
               <div className="edu-card__head">
-                <h3>Qualification status</h3>
+                <h3>Degrees</h3>
                 <BadgeCheck aria-hidden="true" size={22} strokeWidth={1.5} />
               </div>
-              <div className="empty-state">
-                <p>{academicProfile.qualificationsNote}</p>
-              </div>
+              <ul className="edu-degrees">
+                {degrees.map((degree) => (
+                  <li key={degree.award}>
+                    <span className="edu-degrees__award">{degree.award}</span>
+                    <span className="edu-degrees__institution">
+                      {degree.institution}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="edu-card__source">{academicProfile.source}</p>
             </article>
 
             <article className="edu-card">
               <div className="edu-card__head">
-                <h3>Reported affiliation</h3>
+                <h3>Academic appointment</h3>
                 <Building2 aria-hidden="true" size={22} strokeWidth={1.5} />
               </div>
               <p>
-                <strong>{profile.affiliation.department}</strong>
+                <strong>{profile.affiliation.role}</strong>
+                <br />
+                {profile.affiliation.department}
                 <br />
                 {profile.affiliation.institution}
                 <br />

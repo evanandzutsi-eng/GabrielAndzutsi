@@ -169,19 +169,19 @@
         },
         {
           "level": 2,
-          "text": "What is documented, listed and still awaiting confirmation."
+          "text": "Degrees, research and academic appointment."
         },
         {
           "level": 3,
-          "text": "Nasarawa State University, Keffi"
+          "text": "PhD in Economics Education"
         },
         {
           "level": 3,
-          "text": "Qualification status"
+          "text": "Degrees"
         },
         {
           "level": 3,
-          "text": "Reported affiliation"
+          "text": "Academic appointment"
         },
         {
           "level": 2,
@@ -246,11 +246,13 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 11328,
+    "contentHeight": 11454,
     "viewportScreenshot": "docs/desktop-viewport.png",
     "fullScreenshot": "docs/desktop-full.png",
     "portraitScreenshot": "docs/desktop-portrait.png",
     "bookScreenshot": "docs/desktop-book.png",
+    "educationScreenshot": "docs/desktop-education.png",
+    "educationFullScreenshot": "docs/desktop-education-full.png",
     "contactScreenshot": "docs/desktop-contact.png",
     "footerScreenshot": "docs/desktop-footer.png"
   },
@@ -424,19 +426,19 @@
         },
         {
           "level": 2,
-          "text": "What is documented, listed and still awaiting confirmation."
+          "text": "Degrees, research and academic appointment."
         },
         {
           "level": 3,
-          "text": "Nasarawa State University, Keffi"
+          "text": "PhD in Economics Education"
         },
         {
           "level": 3,
-          "text": "Qualification status"
+          "text": "Degrees"
         },
         {
           "level": 3,
-          "text": "Reported affiliation"
+          "text": "Academic appointment"
         },
         {
           "level": 2,
@@ -510,11 +512,13 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 18625,
+    "contentHeight": 18750,
     "viewportScreenshot": "docs/mobile-viewport.png",
     "fullScreenshot": "docs/mobile-full.png",
     "portraitScreenshot": "docs/mobile-portrait.png",
     "bookScreenshot": "docs/mobile-book.png",
+    "educationScreenshot": "docs/mobile-education.png",
+    "educationFullScreenshot": "docs/mobile-education-full.png",
     "contactScreenshot": "docs/mobile-contact.png",
     "footerScreenshot": "docs/mobile-footer.png"
   },

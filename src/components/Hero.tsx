@@ -65,7 +65,7 @@ export function Hero() {
       <div className="affiliation-strip" aria-label="Profile summary">
         <div className="container affiliation-strip__inner">
           <p>
-            <span className="affiliation-strip__label">Reported affiliation</span>
+            <span className="affiliation-strip__label">Academic appointment</span>
             <span className="affiliation-strip__value">
               Department of Economics, College of Education, Akwanga
             </span>

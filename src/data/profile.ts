@@ -21,27 +21,42 @@ export const profile = {
   biography: [
     "Dr. Gabriel Akwashiki Andzutsi is an Economics educator and academic researcher whose work centres on how Economics is taught, assessed and understood. His published research spans Economics education, instructional strategies, educational measurement, Mathematical Economics and the relationship between education and economic outcomes.",
     "His documented studies include an examination of concept mapping and secondary-school achievement in Economics, an analysis of educational attainment and the earnings of civil servants, and an investigation of item sequencing in multiple-choice Mathematical Economics assessment.",
-    "He is reported in published research as a lecturer in the Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. A public professional profile also lists postgraduate study at Nasarawa State University, Keffi (2021–2025), with a research topic on the availability and utilisation of e-learning tools in Economics teaching in North-Central Nigerian universities.",
+    "He holds a PhD in Economics Education from Nasarawa State University, Keffi and is a Lecturer in the Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria, as stated on the author biography of his book cover. A public professional profile also lists postgraduate study at Nasarawa State University, Keffi (2021–2025), with a research topic on the availability and utilisation of e-learning tools in Economics teaching in North-Central Nigerian universities.",
     "He is a co-author of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy (Animation Publishers), with Zhelo Job Ibrahim. He is also associated with An Introduction to Mathematics for Economics Made Easy, described in a 2020 author biography as a resource written to make Mathematics for Economics easier to learn and teach.",
   ],
   affiliation: {
     department: "Department of Economics",
     institution: "College of Education, Akwanga",
     location: "Nasarawa State, Nigeria",
+    role: "Lecturer",
     status:
-      "Reported in published research. Current appointment, academic rank and institutional email are awaiting confirmation.",
+      "As stated on the book cover. Current status and institutional email are not independently confirmed.",
   },
   academicProfile: {
+    source:
+      "Degrees and appointment as stated on the author biography of the owner-supplied book cover.",
+    degrees: [
+      {
+        award: "PhD in Economics Education",
+        institution: "Nasarawa State University, Keffi",
+      },
+      {
+        award: "M.Sc. in Economics Education",
+        institution: "University of Jos",
+      },
+      {
+        award: "B.Sc. Ed. in Economics",
+        institution: "Nasarawa State University, Keffi",
+      },
+    ],
     postgraduate: {
       institution: "Nasarawa State University, Keffi",
       period: "2021–2025",
       researchTopic:
         "Comparative Analysis of the Availability and Utilisation of E-Learning Tools in Teaching of Economics in North-Central Nigerian Universities",
       status:
-        "Publicly listed professional-profile entry. Degree title, completion status and award date are not confirmed.",
+        "Publicly listed professional-profile entry. The degree and institution are consistent with the book-cover biography; the award date has not been supplied.",
     },
-    qualificationsNote:
-      "The doctoral title has been supplied by the site owner. The exact degree title, awarding institution and award date have not yet been supplied and are not listed.",
   },
   perspective: {
     quote:

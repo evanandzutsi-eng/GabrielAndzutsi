@@ -15,13 +15,13 @@ This register separates what is documented, what is publicly listed but unverifi
 | Item | Status | Source / note | Where it appears |
 | --- | --- | --- | --- |
 | Name: Gabriel Akwashiki Andzutsi | Documented | Author byline across the three publications | Site-wide |
-| Title: “Dr.” | Supplied by site owner | Owner confirmation accompanying the portrait; exact degree title, institution and award date still pending | Hero, header metadata, footer, structured data |
+| Title: “Dr.” and qualifications | Supplied by site owner | PhD in Economics Education, Nasarawa State University, Keffi; M.Sc. in Economics Education, University of Jos; B.Sc. Ed. in Economics, Nasarawa State University, Keffi — reproduced from the owner-supplied book cover after approval on 6 December 2026. Award dates pending | Hero, Education, structured data |
 | Portrait | Supplied by site owner | `public/portrait.jpg` (1099 × 1280), replaced with the current portrait on 6 December 2026; descriptive alt text | Hero, Person structured data, social image |
 | Book cover: *Intermediate Macroeconomics* | Supplied by site owner | `public/book-cover.jpg`; title, subtitle, authors, publisher and ISBN reproduced from the printed cover | Book section, Book structured data |
 | Role: Economics educator and academic researcher | Documented | Publication subjects and author biography | Hero, biography |
 | Three publications (2025, 2024, 2020) | Documented | Publisher/DOI records listed in `src/data/publications.ts` | Publications |
 | Publication metadata (titles, authors, journals, volumes, issues, pages, ISSN/DOI) | Documented | Compiled from the publisher records; **re-verify at launch** | Publication cards |
-| Reported affiliation: Department of Economics, College of Education, Akwanga | Documented as reported | Stated in published research; current appointment/rank unconfirmed | Hero strip, About, Education, Contact |
+| Reported affiliation: Department of Economics, College of Education, Akwanga | Documented as reported | Stated in published research; the “Lecturer” rank is also stated on the owner-supplied book cover | Hero strip, About, Education, Contact |
 | Book mention: *An Introduction to Mathematics for Economics Made Easy* | Documented mention only | 2020 author biography; publication details unconfirmed | Book section (secondary note) |
 | Email: `akwashandzutsi7@gmail.com` | Documented source | Listed in the 2024 journal article; displayed per project instruction | Top bar, Contact, structured data |
 | Telephone: +234 807 457 0809 | Supplied by project owner | Provided on 6 December 2026 for publication as a click-to-call link | Contact, structured data |
@@ -39,29 +39,30 @@ This register separates what is documented, what is publicly listed but unverifi
 
 | Item | Status | What is missing | Where it appears |
 | --- | --- | --- | --- |
-| Postgraduate study at Nasarawa State University, Keffi (2021–2025) | Publicly listed | Degree title, programme, completion status and award date | Academic profile |
+| Postgraduate study at Nasarawa State University, Keffi (2021–2025) | Publicly listed | Completion status and award date; the degree and institution match the book-cover biography | Academic profile |
 | Listed research topic on e-learning tools in Economics teaching in North-Central Nigerian universities | Publicly listed | Confirmation that this is the approved/final topic and can be public | Academic profile |
-| “Lecturer” in the Department of Economics | Reported in published research | Current appointment, rank, start date and institutional confirmation | Biography / affiliation wording |
+| “Lecturer” in the Department of Economics | Stated on the book cover | Current appointment, start date and institutional email confirmation | Biography / affiliation wording |
 | Research interest themes | Editorial summary of documented work | Owner's approval of the list and wording | Research interests |
 | Teaching areas | Editorial summary of documented work | Confirmation of actual courses, levels and experience if a teaching record is desired | Teaching |
 | Book authorship and description | 2020 biography mention | Authorship status and approved description | Book section (secondary note) |
 
-The site displays “Dr.” on the basis of the owner's confirmation and supplied doctoral portrait. The owner-supplied book cover also states a PhD in Economics Education from Nasarawa State University, Keffi and a lectureship at the College of Education, Akwanga; these details are **not yet added to the profile** and await confirmation. The site does not claim a professorship, an award, a membership, a grant, a citation count or a current official appointment.
+The site displays “Dr.” and the degree titles stated on the owner-supplied book cover, following the owner's approval on 6 December 2026. Award dates and certificates have not been supplied. The site does not claim a professorship, an award, a membership, a grant or a citation count.
 
 ## 3. Awaiting confirmation
 
 ### Identity and credentials
 
 - [ ] Preferred public name order and spelling (currently “Dr. Gabriel Akwashiki Andzutsi”).
-- [ ] Whether to publish the degree details printed on the supplied book cover: PhD in Economics Education, Nasarawa State University, Keffi. The site currently displays only “Dr.” and still labels the qualification as pending.
-- [ ] Award date and completion status for the doctorate.
+- [x] Publish the degree details printed on the supplied book cover — approved by the owner on 6 December 2026 and now displayed: PhD in Economics Education, Nasarawa State University, Keffi; M.Sc. in Economics Education, University of Jos; B.Sc. Ed. in Economics, Nasarawa State University, Keffi.
+- [ ] Award dates and completion status for each degree.
 - [ ] Whether the LinkedIn profile is current and approved for public linking. Its URL slug contains “phd”; the site now also displays “Dr.” based on the owner's confirmation.
 - [ ] Whether the email address should remain the public contact address.
 - [ ] Confirmation of location wording (“Nasarawa State, Nigeria”).
 
 ### Appointment and affiliation
 
-- [ ] Current appointment, academic rank and department wording. The supplied book cover describes the owner as a Lecturer in the Department of Economics, College of Education, Akwanga.
+- [x] Publish the lectureship printed on the supplied book cover — approved by the owner on 6 December 2026. The site displays “Lecturer, Department of Economics, College of Education, Akwanga”.
+- [ ] Confirmation that the appointment is current, together with the start date and any preferred rank wording.
 - [ ] Whether “College of Education, Akwanga” is the current employer and the preferred institutional name.
 - [ ] Whether an institutional email or official profile should replace or supplement the personal email.
 - [ ] Approval of the disclaimer: “Not an official website of the College of Education, Akwanga.”
@@ -147,8 +148,8 @@ No course files, lecture notes, grades, deadlines or downloadable materials are 
 
 Resolve or explicitly accept the following before publishing:
 
-1. Preferred name spelling; whether to publish the PhD in Economics Education / Nasarawa State University, Keffi details printed on the book cover; and the award date.
-2. Current appointment/affiliation wording and institutional disclaimer (the book cover describes a lectureship at the College of Education, Akwanga).
+1. Preferred name spelling; award dates and completion status for the published degrees (titles and institutions are supplied).
+2. Confirmation that the published lectureship is current, plus the institutional disclaimer.
 3. Approval of the email address, telephone number and LinkedIn profile.
 4. Final verification of all publication metadata and links.
 5. Publication year, edition and page count for *Intermediate Macroeconomics* (title, authors, publisher, ISBN and cover are supplied).
@@ -161,7 +162,7 @@ Resolve or explicitly accept the following before publishing:
 
 > To finish the website accurately, please confirm:
 >
-> 1. Your preferred public name spelling and whether the PhD in Economics Education / Nasarawa State University, Keffi details on the book cover may be published, together with the award date.
+> 1. Your preferred public name spelling and the award dates and completion status of the PhD in Economics Education (Nasarawa State University, Keffi) and the other degrees now shown on the site.
 > 2. Your current appointment, academic rank and preferred institutional wording.
 > 3. Whether `akwashandzutsi7@gmail.com`, +234 807 457 0809 and your LinkedIn profile may be published.
 > 4. Whether the three listed publications are complete, and whether their metadata is correct.

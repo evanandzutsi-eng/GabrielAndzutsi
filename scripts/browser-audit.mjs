@@ -336,6 +336,20 @@ async function auditViewport(name, width, height, mobile) {
     Buffer.from(viewportShot.data, "base64"),
   );
 
+  await evaluate(`(async () => {
+    [...document.images].forEach((image) => {
+      if (!image.loading) return;
+      const replacement = image.cloneNode(true);
+      replacement.removeAttribute("loading");
+      image.replaceWith(replacement);
+    });
+    await Promise.all(
+      [...document.images].map((image) => image.decode().catch(() => {}))
+    );
+    return true;
+  })()`);
+  await wait(300);
+
   const layout = await send("Page.getLayoutMetrics");
   const content = layout.cssContentSize;
   const fullShot = await send("Page.captureScreenshot", {
@@ -367,7 +381,7 @@ async function auditViewport(name, width, height, mobile) {
     Buffer.from(portraitShot.data, "base64"),
   );
 
-  for (const section of ["book", "contact"]) {
+  for (const section of ["book", "education", "contact"]) {
     await evaluate(
       `document.querySelector("#${section}").scrollIntoView({ block: "start", behavior: "instant" }); "ok"`,
     );
@@ -380,6 +394,29 @@ async function auditViewport(name, width, height, mobile) {
       path.join(docs, `${name}-${section}.png`),
       Buffer.from(sectionShot.data, "base64"),
     );
+
+    if (section === "education") {
+      const rect = JSON.parse(
+        await evaluate(`(() => {
+          const box = document.querySelector("#education").getBoundingClientRect();
+          return JSON.stringify({
+            x: box.left + scrollX,
+            y: box.top + scrollY,
+            width: box.width,
+            height: box.height,
+          });
+        })()`),
+      );
+      const sectionFullShot = await send("Page.captureScreenshot", {
+        format: "png",
+        captureBeyondViewport: true,
+        clip: { ...rect, scale: 1 },
+      });
+      fs.writeFileSync(
+        path.join(docs, `${name}-education-full.png`),
+        Buffer.from(sectionFullShot.data, "base64"),
+      );
+    }
   }
 
   await evaluate(`window.scrollTo({ top: document.body.scrollHeight, behavior: "instant" }); "ok"`);
@@ -402,6 +439,8 @@ async function auditViewport(name, width, height, mobile) {
     fullScreenshot: `docs/${name}-full.png`,
     portraitScreenshot: `docs/${name}-portrait.png`,
     bookScreenshot: `docs/${name}-book.png`,
+    educationScreenshot: `docs/${name}-education.png`,
+    educationFullScreenshot: `docs/${name}-education-full.png`,
     contactScreenshot: `docs/${name}-contact.png`,
     footerScreenshot: `docs/${name}-footer.png`,
   };

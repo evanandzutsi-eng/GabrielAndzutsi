@@ -46,8 +46,8 @@ This is a real person's professional record. Never invent or silently upgrade a 
 
 ### Never add without explicit confirmation
 
-- Qualifications, degree titles, disciplines, graduation dates or award dates
-- Academic rank, current appointment, employment history or institutional email
+- Qualifications, degree titles, disciplines, graduation dates or award dates beyond what is published below
+- Academic rank, current appointment, employment history or institutional email beyond what is published below
 - Awards, memberships, grants, citations, h-index or other metrics
 - Testimonials, endorsements or student outcomes
 - Photographs other than the owner-supplied portrait and book cover; never use stock portraits or generated likenesses
@@ -58,13 +58,13 @@ This is a real person's professional record. Never invent or silently upgrade a 
 
 ### Current factual status
 
-- **Name and title:** displayed as “Dr. Gabriel Akwashiki Andzutsi”. The “Dr.” title was supplied by the site owner. The supplied book cover states a PhD in Economics Education from Nasarawa State University, Keffi; this is not yet published on the profile and the award date is unknown. Do not add the discipline, institution or award date without explicit confirmation.
+- **Name and title:** displayed as “Dr. Gabriel Akwashiki Andzutsi”. The “Dr.” title was supplied by the site owner. Following the owner's approval on 6 December 2026, the Education section publishes the degrees stated on the book cover: PhD in Economics Education (Nasarawa State University, Keffi), M.Sc. in Economics Education (University of Jos) and B.Sc. Ed. in Economics (Nasarawa State University, Keffi). Award dates are unknown; do not invent them.
 - **Portrait:** the hero uses the owner-supplied photograph `public/portrait.jpg` (1099 × 1280) with descriptive alt text. Do not replace it with a stock or generated likeness.
 - **Telephone:** +234 807 457 0809, supplied by the owner for publication as a click-to-call link. Do not add WhatsApp or other messaging links without confirmation.
-- **Affiliation:** Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. This is reported in published research and is labelled **reported affiliation / awaiting confirmation**.
+- **Affiliation:** Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. The “Lecturer” rank is published from the book cover; the current status and institutional email remain unconfirmed.
 - **Email:** `akwashandzutsi7@gmail.com`, taken from the 2024 journal article and configurable through `VITE_CONTACT_EMAIL`. The site notes its source.
 - **LinkedIn:** `https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307`, shown as a professional profile.
-- **Postgraduate entry:** Nasarawa State University, Keffi (2021–2025) and the listed research topic come from a public professional profile. It is labelled **publicly listed · unconfirmed**; the degree title, completion status and award date are not confirmed.
+- **Postgraduate entry:** Nasarawa State University, Keffi (2021–2025) and the listed doctoral research topic come from a public professional profile. The degree and institution match the book-cover biography; the award date is not confirmed.
 - **Publications:** three documented works (2025 concept mapping; 2024 educational attainment and income; 2020 item sequencing). Keep metadata and links aligned with the publisher records in `src/data/publications.ts`.
 - **Book:** *Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy* (Animation Publishers, ISBN 978-62116-7-1) is co-authored with Zhelo Job Ibrahim. Title, subtitle, authors, publisher, ISBN and cover come from the owner-supplied cover. Publication year, edition and page count are not shown and remain pending; do not invent them. *An Introduction to Mathematics for Economics Made Easy* remains a secondary, unconfirmed mention from a 2020 author biography.
 - **Teaching:** the five areas describe subjects reflected in documented research. No courses, student levels, appointments or length of experience are confirmed.
@@ -132,6 +132,7 @@ npm run audit:browser   # separate terminal; requires Chrome
 - [ ] The owner-supplied portrait is present, loads correctly and has descriptive alt text
 - [ ] The owner-supplied book cover is present, loads correctly and its printed metadata matches `src/data/learning.ts`
 - [ ] The click-to-call phone link resolves and matches `profile.phoneHref`
+- [ ] The published degrees and “Lecturer” rank match `src/data/profile.ts` and the owner-approved book cover wording
 - [ ] No stock portrait, placeholder or invented credential is presented as real
 
 ## Deployment guardrails
@@ -145,13 +146,13 @@ npm run audit:browser   # separate terminal; requires Chrome
 
 ## Known limitations
 
-- The book cover states a PhD in Economics Education and a lectureship, but these profile details are not yet published and the award date is unconfirmed.
-- No confirmed academic rank or current appointment on the site.
+- Award dates and certificates for the published degrees are unconfirmed; the titles and institutions come from the book cover.
+- The lectureship is published from the book cover; current status and institutional email remain unconfirmed.
 - No confirmed teaching record or student resources.
 - The publication year, edition and page count for *Intermediate Macroeconomics* are unconfirmed.
 - The contact form has no delivery backend by default.
 - The site has not been tested in Safari or Firefox; Chrome-based browser audit only.
-- The current working directory is not a Git repository, so changes are not tracked by Git unless the owner initialises one.
+- The working directory is a Git repository (`main`) connected to the Vercel project for automatic production deploys.
 
 ## Agent operating rules
 

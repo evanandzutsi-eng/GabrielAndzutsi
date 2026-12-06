@@ -295,7 +295,7 @@ If Chrome is not in the default Windows location, set `CHROME_PATH`. If the prev
 
 ## 14. Live deployment
 
-The production site was deployed to Vercel on 5 December 2026, updated with the current portrait, book cover and phone number on 6 December 2026, and audited against the live URL with `PREVIEW_URL=https://gabrielandzutsi.vercel.app`.
+The production site was deployed to Vercel on 5 December 2026, updated with the current portrait, book cover, phone number and the owner-approved book-cover credentials on 6 December 2026, and audited against the live URL with `PREVIEW_URL=https://gabrielandzutsi.vercel.app`.
 
 | Check | Result |
 | --- | --- |
@@ -305,6 +305,7 @@ The production site was deployed to Vercel on 5 December 2026, updated with the 
 | Portrait | `/portrait.jpg` returns 200, `image/jpeg`, 142,884 bytes |
 | Book cover | `/book-cover.jpg` returns 200, `image/jpeg`, 178,362 bytes |
 | Phone | `tel:+2348074570809` present in Contact and Person JSON-LD |
+| Credentials | PhD/M.Sc./B.Sc. Ed. degrees and “Lecturer” present in the prerendered HTML; `alumniOf` present in Person JSON-LD |
 | Browser audit | 0 console errors, 0 horizontal overflow at 1440×900 and 390×844 |
 | Portrait in browser | Loaded at 1099 × 1280, descriptive alt text present |
 | Book cover in browser | Loaded at 754 × 1010, descriptive alt text present |

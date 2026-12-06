@@ -36,14 +36,16 @@ Command: `npm run build`
 
 | Asset | Size | Gzip |
 | --- | --- | --- |
-| `dist/index.html` (prerendered) | 55.0 KB | — |
-| CSS | 34.80 KB | 7.34 KB |
-| JavaScript | 271.77 KB | 83.98 KB |
-| SSR entry (not deployed) | 61.51 KB | 14.38 KB |
+| `dist/index.html` (prerendered) | 56.9 KB | — |
+| CSS | 34.50 KB | 7.30 KB |
+| JavaScript | 273.79 KB | 84.62 KB |
+| SSR entry (not deployed) | 63.97 KB | 14.96 KB |
 | Font files (13 WOFF2 subsets) | ≈ 399 KB total | — |
-| Portrait (`public/portrait.jpg`) | 123.8 KB | — |
+| Portrait (`public/portrait.jpg`) | 139.5 KB | — |
+| Book cover (`public/book-cover.jpg`) | 174.2 KB | — |
+| Social image (`public/og-image.png`) | 329.5 KB | — |
 
-The pre-prerender HTML shell is 4.27 KB. Fonts are self-hosted and split by subset; browsers fetch only the subsets they need.
+The pre-prerender HTML shell is 4.39 KB. Fonts are self-hosted and split by subset; browsers fetch only the subsets they need.
 
 ## 3. Content and structural checks
 
@@ -65,7 +67,11 @@ Result: **Pass**
 - All nine section IDs present: `home`, `about`, `research`, `publications`, `book`, `teaching`, `education`, `resources`, `contact`
 - All three publication links present
 - Owner-supplied portrait referenced at `/portrait.jpg` with the expected alt text
-- Old “Approved portrait to be added” placeholder text absent
+- Old "Approved portrait to be added" placeholder text absent
+- Owner-supplied book cover referenced at `/book-cover.jpg` with the expected alt text
+- Printed book metadata present: *Intermediate Macroeconomics*, Animation Publishers and ISBN `978-62116-7-1`
+- Click-to-call link `tel:+2348074570809` present
+- Old "Cover to be confirmed" placeholder text absent
 - Forbidden-claim guardrails pass (no “Professor”, “PhD in”, “Google Scholar”, “ORCID”, “Scopus”, “ResearchGate”, “award-winning” or “years of experience”)
 
 ## 4. Browser audit
@@ -105,7 +111,7 @@ The off-screen honeypot field is intentionally positioned outside the viewport a
 | `main` landmark | Present | Present |
 | Skip link | `#main` | `#main` |
 | `h1` count | 1 | 1 |
-| Images missing `alt` | 0 (one portrait image, alt present) | 0 |
+| Images missing `alt` | 0 (portrait and book cover, both with alt) | 0 |
 | Form controls without labels | 0 | 0 |
 | Links/buttons without accessible names | 0 | 0 |
 | Duplicate IDs | 0 | 0 |
@@ -144,10 +150,10 @@ Reviewed at 1440 px and 390 px:
 - Hero, header, affiliation strip
 - About and research interests
 - Publications list, filters and publication cards
-- Book feature and pending-details panel
+- Book feature, supplied cover, printed metadata and pending-details panel
 - Teaching and academic profile
 - Student learning hub
-- Contact details and form
+- Contact details, including the click-to-call phone number, and form
 - Footer
 - Mobile menu open state
 
@@ -156,11 +162,13 @@ Artifacts:
 - `docs/desktop-viewport.png`
 - `docs/desktop-full.png`
 - `docs/desktop-portrait.png`
+- `docs/desktop-book.png`
 - `docs/desktop-contact.png`
 - `docs/desktop-footer.png`
 - `docs/mobile-viewport.png`
 - `docs/mobile-full.png`
 - `docs/mobile-portrait.png`
+- `docs/mobile-book.png`
 - `docs/mobile-contact.png`
 - `docs/mobile-footer.png`
 - `docs/mobile-menu-open.png`
@@ -178,37 +186,53 @@ Issues found and fixed during review:
 | Check | Result |
 | --- | --- |
 | File | `public/portrait.jpg` |
-| Dimensions | 944 × 1125 px |
-| File size | 123,814 bytes |
+| Dimensions | 1099 × 1280 px |
+| File size | 142,884 bytes |
 | HTTP response | 200, `image/jpeg` |
 | Rendered image | `/portrait.jpg`, complete in both viewports |
-| Intrinsic size in browser | 944 × 1125, matching the HTML attributes |
+| Intrinsic size in browser | 1099 × 1280, matching the HTML attributes |
 | Alt text | “Dr. Gabriel Akwashiki Andzutsi wearing doctoral academic dress” |
 | Loading | `loading="eager"`, `decoding="async"`, `fetchPriority="high"` |
 | Preload | React emitted `<link rel="preload" as="image" href="/portrait.jpg">` |
 | Layout | 4:5 frame, `object-fit: cover`, no horizontal overflow at either viewport |
 | Structured data | Person `image` points to `/portrait.jpg` |
 
-The portrait was supplied by the project owner and integrated into the hero on 5 December 2026. Publication rights, credit and final crop confirmation remain in `CONFIRMATIONS.md`.
+The current portrait was supplied by the project owner and integrated into the hero on 6 December 2026. Publication rights, credit and final crop confirmation remain in `CONFIRMATIONS.md`.
 
-## 8. SEO and metadata
+## 8. Book cover and phone integration
+
+| Check | Result |
+| --- | --- |
+| Book cover file | `public/book-cover.jpg` |
+| Source | Owner-supplied full cover wrap, cropped to the front cover |
+| Dimensions | 754 × 1010 px |
+| File size | 178,362 bytes |
+| Rendering | `<img>` with explicit dimensions, `loading="lazy"`, `decoding="async"` |
+| Alt text | “Cover of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy by Andzutsi Gabriel Akwashiki and Zhelo Job Ibrahim” |
+| Printed metadata | Title, subtitle, authors, Animation Publishers and ISBN `978-62116-7-1` reproduced from the cover |
+| Pending details | Publication year, edition and page count are labelled as pending |
+| Structured data | Book JSON-LD added with authors, publisher, ISBN and cover image |
+| Phone | +234 807 457 0809 displayed in Contact with `tel:+2348074570809`; Person JSON-LD includes `telephone` |
+| Lazy loading | The automated audit forces image loading before measuring; no console errors or layout shift observed |
+
+## 9. SEO and metadata
 
 | Item | Status |
 | --- | --- |
 | Unique title and meta description | Present |
-| Canonical URL | Present; currently uses `VITE_SITE_URL` (`https://example.com` placeholder) |
-| Open Graph title, description, URL, image, dimensions, locale | Present |
+| Canonical URL | `https://gabrielandzutsi.vercel.app` via `VITE_SITE_URL` |
+| Open Graph title, description, URL, image, dimensions, locale | Present; social image regenerated with the current portrait |
 | Twitter summary card | Present |
-| Person JSON-LD | Present |
-| WebSite + ScholarlyArticle JSON-LD | Present |
-| Sitemap and robots | Generated at build time |
-| Social image | `public/og-image.png`, 1200 × 630 |
+| Person JSON-LD | Present, including `telephone` |
+| WebSite + Book + ScholarlyArticle JSON-LD | Present |
+| Sitemap and robots | Generated at build time with the production origin |
+| Social image | `public/og-image.png`, 1200 × 630, current portrait |
 | Favicon | `public/favicon.svg` |
-| Prerendered body content | Present (55.0 KB HTML) |
+| Prerendered body content | Present (56.5 KB HTML) |
 
-The canonical URL, Open Graph URL, JSON-LD IDs and sitemap **must** use the real domain before launch. Set `VITE_SITE_URL` and rebuild.
+The canonical URL, Open Graph URL, JSON-LD IDs and sitemap use the production Vercel origin. Update `VITE_SITE_URL` if a custom domain is connected.
 
-## 9. External link reachability
+## 10. External link reachability
 
 A command-line HTTP check produced:
 
@@ -221,7 +245,7 @@ A command-line HTTP check produced:
 
 The DOI, IAFEE PDF and LinkedIn links should be opened manually in a normal browser and re-confirmed before launch. A 406/999 response does not by itself mean the destination is broken, but it is not proof that it works.
 
-## 10. Contact form
+## 11. Contact form
 
 - Default configuration: `mailto:` fallback. The page explicitly states that nothing is stored on the website.
 - Validation: name, email format, enquiry type and minimum message length are checked client-side.
@@ -230,7 +254,7 @@ The DOI, IAFEE PDF and LinkedIn links should be opened manually in a normal brow
 - Endpoint mode: code posts JSON and only shows “Your enquiry has been sent” after a 2xx response.
 - **Not tested:** a live endpoint submission, because no endpoint is configured. The endpoint contract is documented in `DEPLOYMENT.md`.
 
-## 11. Not tested / limitations
+## 12. Not tested / limitations
 
 - Safari and Firefox
 - Real iOS/Android devices
@@ -245,7 +269,7 @@ The DOI, IAFEE PDF and LinkedIn links should be opened manually in a normal brow
 
 The site has not been deployed. No domain, hosting account, analytics, form service or search console has been connected.
 
-## 12. Reproduction
+## 13. Reproduction
 
 ```bash
 npm install
@@ -259,24 +283,27 @@ npm run audit:browser
 
 If Chrome is not in the default Windows location, set `CHROME_PATH`. If the preview runs elsewhere, set `PREVIEW_URL`.
 
-## 13. Live deployment
+## 14. Live deployment
 
-The production site was deployed to Vercel on 5 December 2026 and audited against the live URL with `PREVIEW_URL=https://gabrielandzutsi.vercel.app`.
+The production site was deployed to Vercel on 5 December 2026, updated with the current portrait, book cover and phone number on 6 December 2026, and audited against the live URL with `PREVIEW_URL=https://gabrielandzutsi.vercel.app`.
 
 | Check | Result |
 | --- | --- |
 | Production URL | https://gabrielandzutsi.vercel.app |
 | HTTP response | 200, `text/html; charset=utf-8` |
 | Canonical / OG / sitemap origin | `https://gabrielandzutsi.vercel.app` |
-| Portrait | `/portrait.jpg` returns 200, `image/jpeg`, 123,814 bytes |
+| Portrait | `/portrait.jpg` returns 200, `image/jpeg`, 142,884 bytes |
+| Book cover | `/book-cover.jpg` returns 200, `image/jpeg`, 178,362 bytes |
+| Phone | `tel:+2348074570809` present in Contact and Person JSON-LD |
 | Browser audit | 0 console errors, 0 horizontal overflow at 1440×900 and 390×844 |
-| Portrait in browser | Loaded at 944 × 1125, descriptive alt text present |
+| Portrait in browser | Loaded at 1099 × 1280, descriptive alt text present |
+| Book cover in browser | Loaded at 754 × 1010, descriptive alt text present |
 | Deployment protection | Public production alias; no authentication wall |
 | Git integration | `main` connected to the Vercel project; push-triggered production build reached **Ready** |
 
-## 14. Conclusion
+## 15. Conclusion
 
-The build is internally consistent, prerenders correctly, includes the owner-supplied portrait with descriptive alt text and a preload hint, passes content guardrails, has no console errors or horizontal overflow at the tested viewports, and exposes a usable, labelled interface on desktop and mobile. The live Vercel deployment reproduces the tested build with the production canonical URL.
+The build is internally consistent, prerenders correctly, includes the owner-supplied portrait and book cover with descriptive alt text and a preload hint for the portrait, exposes the supplied phone number as a click-to-call link, passes content guardrails, has no console errors or horizontal overflow at the tested viewports, and exposes a usable, labelled interface on desktop and mobile. The live Vercel deployment reproduces the tested build with the production canonical URL.
 
 **Testing status: Pass with documented limitations.**  
 **Launch status: Live; remaining items are content confirmations, not technical blockers.**

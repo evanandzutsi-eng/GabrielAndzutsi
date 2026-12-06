@@ -30,7 +30,12 @@ const requiredText = [
   "Effect of Changes in Item-Sequence",
   "10.70382/nijerd.v8i8.026",
   "An Introduction to Mathematics for Economics Made Easy",
+  "Intermediate Macroeconomics",
+  "Theory, Policy and the Nigerian Economy",
+  "Animation Publishers",
+  "978-62116-7-1",
   "akwashandzutsi7@gmail.com",
+  "+234 807 457 0809",
   "Department of Economics",
 ];
 
@@ -98,6 +103,24 @@ check(
 check(
   !html.includes("Approved portrait to be added"),
   "The old portrait placeholder text remains in the output.",
+);
+check(
+  html.includes('src="/book-cover.jpg"'),
+  "Book cover image is missing from the prerendered output.",
+);
+check(
+  html.includes(
+    'alt="Cover of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy by Andzutsi Gabriel Akwashiki and Zhelo Job Ibrahim"',
+  ),
+  "Book cover alt text is missing or has changed.",
+);
+check(
+  html.includes('href="tel:+2348074570809"'),
+  "Click-to-call phone link is missing from the output.",
+);
+check(
+  !html.includes("Cover to be confirmed"),
+  "The old book-cover placeholder text remains in the output.",
 );
 
 const headingCount = (html.match(/<h1\b/g) || []).length;

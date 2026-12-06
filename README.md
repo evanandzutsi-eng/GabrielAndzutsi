@@ -22,7 +22,8 @@ A single-page academic portfolio for **Dr. Gabriel Akwashiki Andzutsi**, an Econ
 - Documented publication records with full metadata, DOI/PDF links, summaries, methodology and reported findings
 - Publication filtering by year with an accessible live region
 - Owner-supplied doctoral portrait integrated into the hero with descriptive alternative text
-- Clearly labelled book feature with pending details left blank rather than invented
+- Owner-supplied book cover for *Intermediate Macroeconomics* with title, authors, publisher and ISBN reproduced from the printed cover; publication year left pending
+- Click-to-call telephone number in the contact section, alongside email and LinkedIn
 - Academic profile section separating **documented**, **publicly listed but unconfirmed** and **awaiting confirmation** information
 - Contact form with client-side validation:
   - default mode prepares an email in the visitor's own mail application (`mailto:`)
@@ -129,7 +130,7 @@ After editing, run `npm run build` and `npm run check`. The check fails if requi
 
 ### Portrait
 
-The hero uses the owner-supplied photograph at `public/portrait.jpg` (944 × 1125), rendered by `src/components/Portrait.tsx` with explicit dimensions, descriptive `alt` text and eager loading. Do not replace it with a stock or generated likeness.
+The hero uses the owner-supplied photograph at `public/portrait.jpg` (1099 × 1280), rendered by `src/components/Portrait.tsx` with explicit dimensions, descriptive `alt` text and eager loading. Do not replace it with a stock or generated likeness.
 
 If the owner supplies a new photograph:
 
@@ -181,10 +182,12 @@ No custom domain has been purchased. The public contact email and LinkedIn profi
 This is a real person's professional website. The project follows strict rules:
 
 - No invented qualifications, degree titles, academic ranks, employment history, awards, memberships, grants, citations, metrics, testimonials or contact details.
-- The “Dr.” title was supplied by the site owner. The exact degree title, awarding institution and award date remain unconfirmed and are not listed.
+- The “Dr.” title was supplied by the site owner. The supplied book cover states a PhD in Economics Education from Nasarawa State University, Keffi and a lectureship at the College of Education, Akwanga; those details have not yet been added to the profile pending confirmation, so the education section still marks them as pending.
 - The hero portrait is the owner-supplied photograph. It must not be replaced with a stock or generated likeness.
 - Publication records are limited to the three documented works and are labelled with their reported methodology and findings.
-- The book is presented only as identified in a 2020 author biography; publisher, year, ISBN, edition, page count and authorship status are explicitly pending.
+- The book cover for *Intermediate Macroeconomics* was supplied by the owner. Title, subtitle, authorship, publisher and ISBN are reproduced from the printed cover. The publication year, edition and page count are not shown and remain pending.
+- *An Introduction to Mathematics for Economics Made Easy* is still presented only as identified in a 2020 author biography, with its publication details pending.
+- The telephone number was supplied by the owner for the site. It is published as a click-to-call link in the contact section.
 - The affiliation is labelled **reported** and **awaiting confirmation**.
 - Research interests and teaching areas are editorial summaries of documented work, not claims of an official list or a confirmed teaching record.
 - The site is a personal academic portfolio, not an official College of Education, Akwanga website.

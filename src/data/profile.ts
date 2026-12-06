@@ -10,6 +10,8 @@ export const profile = {
   discipline: "Economics & Economics Education",
   location: "Nasarawa State, Nigeria",
   email: "akwashandzutsi7@gmail.com",
+  phone: "+234 807 457 0809",
+  phoneHref: "tel:+2348074570809",
   linkedin:
     "https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307",
   intro:
@@ -20,7 +22,7 @@ export const profile = {
     "Dr. Gabriel Akwashiki Andzutsi is an Economics educator and academic researcher whose work centres on how Economics is taught, assessed and understood. His published research spans Economics education, instructional strategies, educational measurement, Mathematical Economics and the relationship between education and economic outcomes.",
     "His documented studies include an examination of concept mapping and secondary-school achievement in Economics, an analysis of educational attainment and the earnings of civil servants, and an investigation of item sequencing in multiple-choice Mathematical Economics assessment.",
     "He is reported in published research as a lecturer in the Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. A public professional profile also lists postgraduate study at Nasarawa State University, Keffi (2021–2025), with a research topic on the availability and utilisation of e-learning tools in Economics teaching in North-Central Nigerian universities.",
-    "He is associated with the book An Introduction to Mathematics for Economics Made Easy, described in a 2020 author biography as a resource written to make Mathematics for Economics easier to learn and teach.",
+    "He is a co-author of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy (Animation Publishers), with Zhelo Job Ibrahim. He is also associated with An Introduction to Mathematics for Economics Made Easy, described in a 2020 author biography as a resource written to make Mathematics for Economics easier to learn and teach.",
   ],
   affiliation: {
     department: "Department of Economics",

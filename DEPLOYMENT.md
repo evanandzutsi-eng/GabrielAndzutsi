@@ -144,6 +144,8 @@ Do not purchase a domain or change DNS without the owner's approval. Once a doma
 - [ ] `https://your-domain/` loads over HTTPS without mixed-content warnings
 - [ ] Page title, description and social preview are correct
 - [ ] `https://your-domain/portrait.jpg` returns the owner-supplied portrait
+- [ ] `https://your-domain/book-cover.jpg` returns the owner-supplied book cover
+- [ ] The contact phone link resolves to `tel:+2348074570809`
 - [ ] `https://your-domain/og-image.png` returns the 1200×630 image
 - [ ] `https://your-domain/sitemap.xml` and `robots.txt` show the real domain
 - [ ] All navigation anchors work and the mobile menu operates

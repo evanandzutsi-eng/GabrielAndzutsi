@@ -41,8 +41,16 @@ export type LearningCategory = {
 
 export type Book = {
   title: string;
+  subtitle?: string;
+  authors: string[];
+  publisher?: string;
+  isbn?: string;
+  cover: string;
+  coverAlt: string;
   description: string;
   source: string;
   status: string;
   pendingDetails: string[];
+  earlierTitle?: string;
+  earlierNote?: string;
 };

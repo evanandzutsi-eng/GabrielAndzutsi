@@ -25,13 +25,15 @@ The site is built and ready to deploy, but it is **not yet deployed**. Several p
 | `src/data/publications.ts` | The three documented publication records |
 | `src/data/researchInterests.ts` | Seven research themes |
 | `src/data/teaching.ts` | Teaching areas reflected in research |
-| `src/data/learning.ts` | Book feature and learning-hub categories |
+| `src/data/learning.ts` | Book record (cover, printed metadata, pending details) and learning-hub categories |
 | `src/config.ts` | Public env configuration |
 | `src/lib/contact.ts` | Validation and `mailto:` construction |
 | `src/components/Portrait.tsx` | Hero portrait image, alt text and caption |
-| `public/portrait.jpg` | Owner-supplied doctoral portrait (944 × 1125) |
-| `src/components/Contact.tsx` | Contact form and delivery states |
-| `src/components/StructuredData.tsx` | WebSite and ScholarlyArticle JSON-LD |
+| `public/portrait.jpg` | Owner-supplied doctoral portrait (1099 × 1280) |
+| `public/book-cover.jpg` | Owner-supplied front cover of *Intermediate Macroeconomics* (754 × 1010) |
+| `src/components/BookSection.tsx` | Book cover, printed metadata, status and pending details |
+| `src/components/Contact.tsx` | Contact form, email/phone/LinkedIn methods and delivery states |
+| `src/components/StructuredData.tsx` | WebSite, Book and ScholarlyArticle JSON-LD |
 | `index.html` | Base metadata, Person JSON-LD, Vite entry |
 | `scripts/prerender.mjs` | Prerender, sitemap and robots generation |
 | `scripts/check-content.mjs` | Content and structural regression checks |
@@ -48,22 +50,23 @@ This is a real person's professional record. Never invent or silently upgrade a 
 - Academic rank, current appointment, employment history or institutional email
 - Awards, memberships, grants, citations, h-index or other metrics
 - Testimonials, endorsements or student outcomes
-- Photographs other than the owner-supplied portrait; never use stock portraits or generated likenesses
+- Photographs other than the owner-supplied portrait and book cover; never use stock portraits or generated likenesses
 - Phone numbers, office addresses, social profiles or contact details
 - Publication records beyond the three documented works
-- Publisher, year, ISBN, edition, page count or authorship claims for the book
+- Publisher, year, ISBN, edition, page count or authorship claims beyond what is printed on the owner-supplied book cover
 - Claims that the site is an official institutional website
 
 ### Current factual status
 
-- **Name and title:** displayed as “Dr. Gabriel Akwashiki Andzutsi”. The “Dr.” title was supplied by the site owner. The exact degree title, awarding institution and award date remain unconfirmed and are not listed. Do not add “PhD in …” or a discipline without confirmation.
-- **Portrait:** the hero uses the owner-supplied photograph `public/portrait.jpg` with descriptive alt text. Do not replace it with a stock or generated likeness.
+- **Name and title:** displayed as “Dr. Gabriel Akwashiki Andzutsi”. The “Dr.” title was supplied by the site owner. The supplied book cover states a PhD in Economics Education from Nasarawa State University, Keffi; this is not yet published on the profile and the award date is unknown. Do not add the discipline, institution or award date without explicit confirmation.
+- **Portrait:** the hero uses the owner-supplied photograph `public/portrait.jpg` (1099 × 1280) with descriptive alt text. Do not replace it with a stock or generated likeness.
+- **Telephone:** +234 807 457 0809, supplied by the owner for publication as a click-to-call link. Do not add WhatsApp or other messaging links without confirmation.
 - **Affiliation:** Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. This is reported in published research and is labelled **reported affiliation / awaiting confirmation**.
 - **Email:** `akwashandzutsi7@gmail.com`, taken from the 2024 journal article and configurable through `VITE_CONTACT_EMAIL`. The site notes its source.
 - **LinkedIn:** `https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307`, shown as a professional profile.
 - **Postgraduate entry:** Nasarawa State University, Keffi (2021–2025) and the listed research topic come from a public professional profile. It is labelled **publicly listed · unconfirmed**; the degree title, completion status and award date are not confirmed.
 - **Publications:** three documented works (2025 concept mapping; 2024 educational attainment and income; 2020 item sequencing). Keep metadata and links aligned with the publisher records in `src/data/publications.ts`.
-- **Book:** *An Introduction to Mathematics for Economics Made Easy* is identified only in the 2020 author biography. Publisher, year, ISBN, edition, page count and authorship status are pending. Do not add a cover, purchase link or verified-publication claim.
+- **Book:** *Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy* (Animation Publishers, ISBN 978-62116-7-1) is co-authored with Zhelo Job Ibrahim. Title, subtitle, authors, publisher, ISBN and cover come from the owner-supplied cover. Publication year, edition and page count are not shown and remain pending; do not invent them. *An Introduction to Mathematics for Economics Made Easy* remains a secondary, unconfirmed mention from a 2020 author biography.
 - **Teaching:** the five areas describe subjects reflected in documented research. No courses, student levels, appointments or length of experience are confirmed.
 - **Student hub:** categories only. No files, grades, lecture notes, course codes or LMS features exist.
 
@@ -127,11 +130,13 @@ npm run audit:browser   # separate terminal; requires Chrome
 - [ ] Internal anchors resolve; external links keep `rel="noopener noreferrer"`
 - [ ] All factual claims are supported or labelled for confirmation
 - [ ] The owner-supplied portrait is present, loads correctly and has descriptive alt text
+- [ ] The owner-supplied book cover is present, loads correctly and its printed metadata matches `src/data/learning.ts`
+- [ ] The click-to-call phone link resolves and matches `profile.phoneHref`
 - [ ] No stock portrait, placeholder or invented credential is presented as real
 
 ## Deployment guardrails
 
-- Do not deploy, publish, purchase a domain, connect external services or send messages without the project owner's explicit approval.
+- The site is live on Vercel at `https://gabrielandzutsi.vercel.app` with GitHub auto-deploy from `main`. Do not change hosting, purchase a domain, connect external services or send messages without the project owner's explicit approval.
 - Before deployment, set `VITE_SITE_URL` to the real HTTPS origin and confirm the email and LinkedIn profile are approved for publication.
 - Deploy the `dist/` directory. Do not deploy `dist-server/`, `node_modules/`, `.env`, `.chrome-audit/` or local screenshots.
 - No redirects or SPA rewrite rules are required: the site is a single prerendered page with hash anchors.
@@ -140,10 +145,10 @@ npm run audit:browser   # separate terminal; requires Chrome
 
 ## Known limitations
 
-- The doctoral portrait is integrated, but the exact degree title, awarding institution and award date are still unconfirmed.
-- No confirmed academic rank or current appointment.
+- The book cover states a PhD in Economics Education and a lectureship, but these profile details are not yet published and the award date is unconfirmed.
+- No confirmed academic rank or current appointment on the site.
 - No confirmed teaching record or student resources.
-- The book's publication details are unconfirmed.
+- The publication year, edition and page count for *Intermediate Macroeconomics* are unconfirmed.
 - The contact form has no delivery backend by default.
 - The site has not been tested in Safari or Firefox; Chrome-based browser audit only.
 - The current working directory is not a Git repository, so changes are not tracked by Git unless the owner initialises one.

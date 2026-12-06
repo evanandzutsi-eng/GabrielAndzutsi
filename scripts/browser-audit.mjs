@@ -137,6 +137,20 @@ async function auditViewport(name, width, height, mobile) {
   await send("Page.navigate", { url: baseUrl });
   await wait(1400);
   await evaluate("document.fonts.ready.then(() => true)");
+  await evaluate(`(async () => {
+    [...document.images].forEach((image) => {
+      image.loading = "eager";
+    });
+    const step = Math.max(400, Math.round(innerHeight * 0.8));
+    const pageHeight = document.body.scrollHeight;
+    for (let y = 0; y < pageHeight; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((resolve) => setTimeout(resolve, 80));
+    }
+    window.scrollTo(0, 0);
+    await new Promise((resolve) => setTimeout(resolve, 400));
+    return true;
+  })()`);
 
   const metrics = await evaluate(`(() => {
     const overflow = [...document.querySelectorAll('body *')]
@@ -347,7 +361,7 @@ async function auditViewport(name, width, height, mobile) {
     Buffer.from(portraitShot.data, "base64"),
   );
 
-  for (const section of ["contact"]) {
+  for (const section of ["book", "contact"]) {
     await evaluate(
       `document.querySelector("#${section}").scrollIntoView({ block: "start", behavior: "instant" }); "ok"`,
     );
@@ -381,6 +395,7 @@ async function auditViewport(name, width, height, mobile) {
     viewportScreenshot: `docs/${name}-viewport.png`,
     fullScreenshot: `docs/${name}-full.png`,
     portraitScreenshot: `docs/${name}-portrait.png`,
+    bookScreenshot: `docs/${name}-book.png`,
     contactScreenshot: `docs/${name}-contact.png`,
     footerScreenshot: `docs/${name}-footer.png`,
   };

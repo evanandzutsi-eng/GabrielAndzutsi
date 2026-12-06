@@ -1,5 +1,6 @@
 import { publications } from "../data/publications";
 import { profile } from "../data/profile";
+import { book } from "../data/learning";
 import { siteConfig } from "../config";
 
 export function StructuredData() {
@@ -13,6 +14,28 @@ export function StructuredData() {
         name: profile.displayName,
         inLanguage: "en",
         publisher: { "@id": `${siteConfig.siteUrl}/#person` },
+      },
+      {
+        "@type": "Book",
+        "@id": `${siteConfig.siteUrl}/#book`,
+        name: book.title,
+        ...(book.subtitle ? { alternativeHeadline: book.subtitle } : {}),
+        author: book.authors.map((author) => ({
+          "@type": "Person",
+          name: author,
+        })),
+        ...(book.publisher
+          ? {
+              publisher: {
+                "@type": "Organization",
+                name: book.publisher,
+              },
+            }
+          : {}),
+        ...(book.isbn ? { isbn: book.isbn } : {}),
+        image: `${siteConfig.siteUrl}${book.cover}`,
+        inLanguage: "en",
+        url: `${siteConfig.siteUrl}/#book`,
       },
       ...publications.map((publication) => ({
         "@type": "ScholarlyArticle",

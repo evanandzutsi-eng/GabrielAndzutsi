@@ -5,6 +5,7 @@ import {
   Loader2,
   Mail,
   MapPin,
+  Phone,
   Send,
 } from "lucide-react";
 import { LinkedInIcon } from "./icons";
@@ -145,6 +146,16 @@ export function Contact() {
               </span>
             </a>
 
+            <a className="contact-method" href={profile.phoneHref}>
+              <span className="contact-method__icon" aria-hidden="true">
+                <Phone size={20} strokeWidth={1.6} />
+              </span>
+              <span>
+                <small>Phone</small>
+                <strong>{profile.phone}</strong>
+              </span>
+            </a>
+
             <a
               className="contact-method"
               href={profile.linkedin}
@@ -175,8 +186,9 @@ export function Contact() {
           </div>
 
           <p className="contact__source">
-            The email address shown here is the professional address listed in
-            the 2024 journal article.
+            The email address is the professional address listed in the 2024
+            journal article. The telephone number was supplied by Dr. Andzutsi
+            for this website.
           </p>
         </div>
 

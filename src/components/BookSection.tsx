@@ -10,13 +10,17 @@ export function BookSection() {
       aria-labelledby="book-title"
     >
       <div className="container book-section__grid">
-        <div className="book-cover" aria-hidden="true">
-          <span className="book-cover__eyebrow">Mathematics for Economics</span>
-          <span className="book-cover__rule" />
-          <span className="book-cover__title">{book.title}</span>
-          <span className="book-cover__mark">GA</span>
-          <span className="book-cover__status">Cover to be confirmed</span>
-        </div>
+        <figure className="book-cover">
+          <img
+            className="book-cover__image"
+            src={book.cover}
+            alt={book.coverAlt}
+            width={754}
+            height={1010}
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
 
         <div className="book-section__body">
           <SectionHeading
@@ -27,7 +31,30 @@ export function BookSection() {
           />
 
           <h3 className="book-section__title">{book.title}</h3>
+          {book.subtitle ? (
+            <p className="book-section__subtitle">{book.subtitle}</p>
+          ) : null}
           <p className="book-section__description">{book.description}</p>
+
+          <dl className="book-section__meta">
+            <div>
+              <dt>Authors</dt>
+              <dd>{book.authors.join(" and ")}</dd>
+            </div>
+            {book.publisher ? (
+              <div>
+                <dt>Publisher</dt>
+                <dd>{book.publisher}</dd>
+              </div>
+            ) : null}
+            {book.isbn ? (
+              <div>
+                <dt>ISBN</dt>
+                <dd>{book.isbn}</dd>
+              </div>
+            ) : null}
+          </dl>
+
           <p className="book-section__source">{book.source}</p>
 
           <div className="book-section__status">
@@ -40,6 +67,13 @@ export function BookSection() {
               <li key={detail}>{detail}</li>
             ))}
           </ul>
+
+          {book.earlierTitle ? (
+            <p className="book-section__earlier">
+              <strong>Also identified:</strong> {book.earlierTitle}.{" "}
+              {book.earlierNote}
+            </p>
+          ) : null}
         </div>
       </div>
     </section>

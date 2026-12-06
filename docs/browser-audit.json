@@ -34,8 +34,15 @@
         {
           "src": "/portrait.jpg",
           "alt": "Dr. Gabriel Akwashiki Andzutsi wearing doctoral academic dress",
-          "naturalWidth": 944,
-          "naturalHeight": 1125,
+          "naturalWidth": 1099,
+          "naturalHeight": 1280,
+          "complete": true
+        },
+        {
+          "src": "/book-cover.jpg",
+          "alt": "Cover of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy by Andzutsi Gabriel Akwashiki and Zhelo Job Ibrahim",
+          "naturalWidth": 754,
+          "naturalHeight": 1010,
           "complete": true
         }
       ],
@@ -130,7 +137,7 @@
         },
         {
           "level": 3,
-          "text": "An Introduction to Mathematics for Economics Made Easy"
+          "text": "Intermediate Macroeconomics"
         },
         {
           "level": 2,
@@ -239,10 +246,11 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 11117,
+    "contentHeight": 11328,
     "viewportScreenshot": "docs/desktop-viewport.png",
     "fullScreenshot": "docs/desktop-full.png",
     "portraitScreenshot": "docs/desktop-portrait.png",
+    "bookScreenshot": "docs/desktop-book.png",
     "contactScreenshot": "docs/desktop-contact.png",
     "footerScreenshot": "docs/desktop-footer.png"
   },
@@ -281,8 +289,15 @@
         {
           "src": "/portrait.jpg",
           "alt": "Dr. Gabriel Akwashiki Andzutsi wearing doctoral academic dress",
-          "naturalWidth": 944,
-          "naturalHeight": 1125,
+          "naturalWidth": 1099,
+          "naturalHeight": 1280,
+          "complete": true
+        },
+        {
+          "src": "/book-cover.jpg",
+          "alt": "Cover of Intermediate Macroeconomics: Theory, Policy and the Nigerian Economy by Andzutsi Gabriel Akwashiki and Zhelo Job Ibrahim",
+          "naturalWidth": 754,
+          "naturalHeight": 1010,
           "complete": true
         }
       ],
@@ -377,7 +392,7 @@
         },
         {
           "level": 3,
-          "text": "An Introduction to Mathematics for Economics Made Easy"
+          "text": "Intermediate Macroeconomics"
         },
         {
           "level": 2,
@@ -495,10 +510,11 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 18261,
+    "contentHeight": 18625,
     "viewportScreenshot": "docs/mobile-viewport.png",
     "fullScreenshot": "docs/mobile-full.png",
     "portraitScreenshot": "docs/mobile-portrait.png",
+    "bookScreenshot": "docs/mobile-book.png",
     "contactScreenshot": "docs/mobile-contact.png",
     "footerScreenshot": "docs/mobile-footer.png"
   },

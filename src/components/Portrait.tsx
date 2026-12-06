@@ -8,8 +8,8 @@ export function Portrait() {
           className="portrait__image"
           src={profile.portrait}
           alt={profile.portraitAlt}
-          width={944}
-          height={1125}
+          width={1099}
+          height={1280}
           loading="eager"
           decoding="async"
           fetchPriority="high"

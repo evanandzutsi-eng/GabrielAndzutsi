@@ -24,7 +24,7 @@ This register separates what is documented, what is publicly listed but unverifi
 | Reported affiliation: Department of Economics, College of Education, Akwanga | Documented as reported | Stated in published research; the “Lecturer” rank is also stated on the owner-supplied book cover | Hero strip, About, Education, Contact |
 | Book mention: *An Introduction to Mathematics for Economics Made Easy* | Documented mention only | 2020 author biography; publication details unconfirmed | Book section (secondary note) |
 | Email: `akwashandzutsi7@gmail.com` | Documented source | Listed in the 2024 journal article; displayed per project instruction | Top bar, Contact, structured data |
-| Telephone: +234 807 457 0809 | Supplied by project owner | Provided on 6 December 2026 for publication as a click-to-call link | Contact, structured data |
+| Telephone: +234 807 457 0809 | Supplied by project owner | Provided on 6 December 2026 for publication as a click-to-call link; WhatsApp link approved the same day | Contact, structured data |
 | LinkedIn profile URL | Supplied by project owner | `ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307` | Contact, structured data |
 
 ### Publication records
@@ -129,7 +129,7 @@ No course files, lecture notes, grades, deadlines or downloadable materials are 
 
 - [ ] Approval to publish the email address and LinkedIn profile.
 - [x] Approval to publish the telephone number +234 807 457 0809 — supplied by the owner on 6 December 2026.
-- [ ] Whether the phone number should also be a WhatsApp link.
+- [x] Whether the phone number should also be a WhatsApp link — approved by the owner on 6 December 2026; the site links to `https://wa.me/2348074570809` alongside click-to-call.
 - [ ] Decision on `mailto:` fallback versus a real form endpoint.
 - [ ] If an endpoint is used: provider, data retention, privacy notice, spam protection and owner access.
 - [ ] Confirmation that no secrets will be exposed in client-side code.

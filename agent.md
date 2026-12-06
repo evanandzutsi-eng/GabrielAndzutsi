@@ -60,7 +60,7 @@ This is a real person's professional record. Never invent or silently upgrade a 
 
 - **Name and title:** displayed as “Dr. Gabriel Akwashiki Andzutsi”. The “Dr.” title was supplied by the site owner. Following the owner's approval on 6 December 2026, the Education section publishes the degrees stated on the book cover: PhD in Economics Education (Nasarawa State University, Keffi), M.Sc. in Economics Education (University of Jos) and B.Sc. Ed. in Economics (Nasarawa State University, Keffi). Award dates are unknown; do not invent them.
 - **Portrait:** the hero uses the owner-supplied photograph `public/portrait.jpg` (1099 × 1280) with descriptive alt text. Do not replace it with a stock or generated likeness.
-- **Telephone:** +234 807 457 0809, supplied by the owner for publication as a click-to-call link. Do not add WhatsApp or other messaging links without confirmation.
+- **Telephone:** +234 807 457 0809, supplied by the owner for publication as a click-to-call link, with an approved WhatsApp link (`https://wa.me/2348074570809`) to the same number. Do not add other messaging links without confirmation.
 - **Affiliation:** Department of Economics, College of Education, Akwanga, Nasarawa State, Nigeria. The “Lecturer” rank is published from the book cover; the current status and institutional email remain unconfirmed.
 - **Email:** `akwashandzutsi7@gmail.com`, taken from the 2024 journal article and configurable through `VITE_CONTACT_EMAIL`. The site notes its source.
 - **LinkedIn:** `https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307`, shown as a professional profile.

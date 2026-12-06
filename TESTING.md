@@ -36,16 +36,16 @@ Command: `npm run build`
 
 | Asset | Size | Gzip |
 | --- | --- | --- |
-| `dist/index.html` (prerendered) | 57.7 KB | — |
+| `dist/index.html` (prerendered) | 58.8 KB | — |
 | CSS | 35.07 KB | 7.40 KB |
-| JavaScript | 274.50 KB | 84.76 KB |
-| SSR entry (not deployed) | 65.01 KB | 15.12 KB |
+| JavaScript | 275.66 KB | 85.20 KB |
+| SSR entry (not deployed) | 66.52 KB | 15.59 KB |
 | Font files (13 WOFF2 subsets) | ≈ 399 KB total | — |
 | Portrait (`public/portrait.jpg`) | 139.5 KB | — |
 | Book cover (`public/book-cover.jpg`) | 174.2 KB | — |
 | Social image (`public/og-image.png`) | 329.5 KB | — |
 
-The pre-prerender HTML shell is 4.42 KB. Fonts are self-hosted and split by subset; browsers fetch only the subsets they need.
+The pre-prerender HTML shell is 4.76 KB. Fonts are self-hosted and split by subset; browsers fetch only the subsets they need.
 
 ## 3. Content and structural checks
 
@@ -73,6 +73,7 @@ Result: **Pass**
 - Published degrees present: PhD in Economics Education, Nasarawa State University, Keffi; University of Jos
 - Published appointment present: “Lecturer”
 - Click-to-call link `tel:+2348074570809` present
+- WhatsApp link `https://wa.me/2348074570809` present
 - Old "Cover to be confirmed" placeholder text absent
 - Forbidden-claim guardrails pass (no “Professor”, “PhD in”, “Google Scholar”, “ORCID”, “Scopus”, “ResearchGate”, “award-winning” or “years of experience”)
 
@@ -220,6 +221,7 @@ The current portrait was supplied by the project owner and integrated into the h
 | Pending details | Publication year, edition and page count are labelled as pending |
 | Structured data | Book JSON-LD added with authors, publisher, ISBN and cover image |
 | Phone | +234 807 457 0809 displayed in Contact with `tel:+2348074570809`; Person JSON-LD includes `telephone` |
+| WhatsApp | Contact links to `https://wa.me/2348074570809` (same number, owner-approved, opens in a new tab) |
 | Qualifications | PhD in Economics Education (Nasarawa State University, Keffi), M.Sc. in Economics Education (University of Jos) and B.Sc. Ed. in Economics (Nasarawa State University, Keffi) published after owner approval; award dates marked as not supplied |
 | Appointment | “Lecturer, Department of Economics, College of Education, Akwanga” published from the same book-cover biography; current status and institutional email marked unconfirmed |
 | Structured data | Person JSON-LD includes `alumniOf` for both universities |
@@ -305,6 +307,7 @@ The production site was deployed to Vercel on 5 December 2026, updated with the 
 | Portrait | `/portrait.jpg` returns 200, `image/jpeg`, 142,884 bytes |
 | Book cover | `/book-cover.jpg` returns 200, `image/jpeg`, 178,362 bytes |
 | Phone | `tel:+2348074570809` present in Contact and Person JSON-LD |
+| WhatsApp | `https://wa.me/2348074570809` present in Contact |
 | Credentials | PhD/M.Sc./B.Sc. Ed. degrees and “Lecturer” present in the prerendered HTML; `alumniOf` present in Person JSON-LD |
 | Browser audit | 0 console errors, 0 horizontal overflow at 1440×900 and 390×844 |
 | Portrait in browser | Loaded at 1099 × 1280, descriptive alt text present |

@@ -12,6 +12,7 @@ export const profile = {
   email: "akwashandzutsi7@gmail.com",
   phone: "+234 807 457 0809",
   phoneHref: "tel:+2348074570809",
+  whatsapp: "https://wa.me/2348074570809",
   linkedin:
     "https://ng.linkedin.com/in/andzutsi-gabriel-akwashiki-phd-021090307",
   intro:

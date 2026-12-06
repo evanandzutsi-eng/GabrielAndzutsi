@@ -23,7 +23,7 @@ A single-page academic portfolio for **Dr. Gabriel Akwashiki Andzutsi**, an Econ
 - Publication filtering by year with an accessible live region
 - Owner-supplied doctoral portrait integrated into the hero with descriptive alternative text
 - Owner-supplied book cover for *Intermediate Macroeconomics* with title, authors, publisher and ISBN reproduced from the printed cover; publication year left pending
-- Click-to-call telephone number in the contact section, alongside email and LinkedIn
+- Click-to-call telephone number and WhatsApp link in the contact section, alongside email and LinkedIn
 - Education section publishing the degrees and lectureship stated on the owner-supplied book cover, with award dates marked as not supplied
 - Academic profile section separating **owner-supplied**, **documented**, **publicly listed but unconfirmed** and **awaiting confirmation** information
 - Contact form with client-side validation:
@@ -188,7 +188,7 @@ This is a real person's professional website. The project follows strict rules:
 - Publication records are limited to the three documented works and are labelled with their reported methodology and findings.
 - The book cover for *Intermediate Macroeconomics* was supplied by the owner. Title, subtitle, authorship, publisher and ISBN are reproduced from the printed cover. The publication year, edition and page count are not shown and remain pending.
 - *An Introduction to Mathematics for Economics Made Easy* is still presented only as identified in a 2020 author biography, with its publication details pending.
-- The telephone number was supplied by the owner for the site. It is published as a click-to-call link in the contact section.
+- The telephone number was supplied by the owner for the site. It is published as a click-to-call link and, after owner approval, as a WhatsApp link to the same number.
 - The “Lecturer, Department of Economics, College of Education, Akwanga” appointment is published from the book-cover biography after owner approval. Current status and institutional email remain unconfirmed.
 - Research interests and teaching areas are editorial summaries of documented work, not claims of an official list or a confirmed teaching record.
 - The site is a personal academic portfolio, not an official College of Education, Akwanga website.

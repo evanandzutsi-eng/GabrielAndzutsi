@@ -246,7 +246,7 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 11454,
+    "contentHeight": 11479,
     "viewportScreenshot": "docs/desktop-viewport.png",
     "fullScreenshot": "docs/desktop-full.png",
     "portraitScreenshot": "docs/desktop-portrait.png",
@@ -512,7 +512,7 @@
         "focused": "contact-name"
       }
     },
-    "contentHeight": 18750,
+    "contentHeight": 18821,
     "viewportScreenshot": "docs/mobile-viewport.png",
     "fullScreenshot": "docs/mobile-full.png",
     "portraitScreenshot": "docs/mobile-portrait.png",

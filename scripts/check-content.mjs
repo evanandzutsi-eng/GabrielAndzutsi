@@ -119,6 +119,10 @@ check(
   "Click-to-call phone link is missing from the output.",
 );
 check(
+  html.includes('href="https://wa.me/2348074570809"'),
+  "WhatsApp link is missing from the output.",
+);
+check(
   html.includes("PhD in Economics Education"),
   "The PhD qualification supplied on the book cover is missing.",
 );

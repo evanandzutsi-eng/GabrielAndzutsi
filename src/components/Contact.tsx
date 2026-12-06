@@ -8,7 +8,7 @@ import {
   Phone,
   Send,
 } from "lucide-react";
-import { LinkedInIcon } from "./icons";
+import { LinkedInIcon, WhatsAppIcon } from "./icons";
 import { profile } from "../data/profile";
 import { siteConfig } from "../config";
 import {
@@ -158,6 +158,21 @@ export function Contact() {
 
             <a
               className="contact-method"
+              href={profile.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="contact-method__icon" aria-hidden="true">
+                <WhatsAppIcon width={20} height={20} />
+              </span>
+              <span>
+                <small>WhatsApp</small>
+                <strong>{profile.phone}</strong>
+              </span>
+            </a>
+
+            <a
+              className="contact-method"
               href={profile.linkedin}
               target="_blank"
               rel="noopener noreferrer"
@@ -189,7 +204,7 @@ export function Contact() {
           <p className="contact__source">
             The email address is the professional address listed in the 2024
             journal article. The telephone number was supplied by Dr. Andzutsi
-            for this website.
+            for this website; the WhatsApp link uses the same number.
           </p>
         </div>
 

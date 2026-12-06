@@ -148,7 +148,13 @@ async function auditViewport(name, width, height, mobile) {
       await new Promise((resolve) => setTimeout(resolve, 80));
     }
     window.scrollTo(0, 0);
-    await new Promise((resolve) => setTimeout(resolve, 400));
+    const images = [...document.images];
+    const started = Date.now();
+    while (Date.now() - started < 8000) {
+      if (images.every((image) => image.complete)) break;
+      await new Promise((resolve) => setTimeout(resolve, 100));
+    }
+    await new Promise((resolve) => setTimeout(resolve, 250));
     return true;
   })()`);
 
